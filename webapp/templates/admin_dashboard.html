@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Admin — Dashboard{% endblock %}
+{% block content %}
+  <h1 style="margin-top:0; letter-spacing:-0.02em; font-size:32px">Recruiter Console</h1>
+  <p class="muted" style="margin-top:-4px">Post a Job Description, run the matcher, and see who's actually interested.</p>
+
+  <div class="card reveal">
+    <h2>Post a Job Description</h2>
+    <p class="muted">Paste any JD — the parser will extract role, skills, experience, location and comp band, then score 200 candidates against it.</p>
+    <form method="post" action="{{ url_for('admin_jd_submit') }}">
+      <div class="jd-input-wrap">
+        <textarea name="jd_text" placeholder="Paste a Job Description here. Free-form text works — the parser handles bullet lists, prose, and multiple sections.">{{ request.form.jd_text or '' }}</textarea>
+      </div>
+      <div class="jd-input-bar">
+        <div class="left">
+          <label for="top_k">Shortlist size</label>
+          <select name="top_k" id="top_k">
+            <option>3</option><option selected>5</option><option>8</option><option>10</option>
+          </select>
+          <span class="muted" style="font-size:12px">candidates returned</span>
+        </div>
+        <button class="btn big" type="submit">Find Candidates →</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="card reveal d2">
+    <h2>Previously posted JDs</h2>
+    {% if jds %}
+      <table class="data">
+        <thead><tr><th>JD ID</th><th>Title</th><th>Role</th><th>Created</th><th></th></tr></thead>
+        <tbody>
+          {% for jd in jds %}
+            <tr>
+              <td><code>{{ jd.jd_id }}</code></td>
+              <td>{{ jd.title }}</td>
+              <td><span class="muted">{{ jd.role_family or '—' }}</span></td>
+              <td class="muted">{{ jd.created_at[:19].replace('T', ' ') }}</td>
+              <td><a class="btn secondary" href="{{ url_for('admin_jd_view', jd_id=jd.jd_id) }}">View shortlist →</a></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p class="muted">No JDs posted yet. Paste one above to get started.</p>
+    {% endif %}
+  </div>
+{% endblock %}

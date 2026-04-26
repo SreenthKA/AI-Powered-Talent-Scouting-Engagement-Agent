@@ -1,0 +1,422 @@
+[
+  {
+    "rank": 1,
+    "match_score": 60.86,
+    "candidate": {
+      "candidate_id": "C1123",
+      "name": "Jin Mehta",
+      "title": "Senior ML Engineer",
+      "email": "jin.mehta.c1123@talentmail.dev",
+      "years_experience": 7,
+      "seniority": "Senior",
+      "current_company": "JPMorgan",
+      "location": "Austin, USA",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "AWS SageMaker",
+        "Docker",
+        "Kubeflow",
+        "Vector Databases",
+        "Hugging Face"
+      ],
+      "summary": "Senior ML Engineer with 7 years of experience, currently at JPMorgan. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 300960,
+      "availability_weeks": 2
+    },
+    "matched_required": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "Vector Databases",
+      "Docker"
+    ],
+    "missing_required": [
+      "Microservices",
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "AWS",
+      "Kubernetes"
+    ],
+    "matched_nice_to_have": [
+      "Kubeflow"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 18.18,
+        "score_0_1": 0.455,
+        "reasoning": "5/11 matched [Python, Machine Learning, PyTorch, Vector Databases, Docker]; missing [Microservices, LLMs, RAG, LangChain, AWS, Kubernetes]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 5.0,
+        "score_0_1": 0.5,
+        "reasoning": "1/2 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 8.68,
+        "score_0_1": 0.579,
+        "reasoning": "TF-IDF cosine=0.58 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "7y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 4.0,
+        "score_0_1": 0.4,
+        "reasoning": "Different locations: JD=Bangalore, candidate=Austin, USA"
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "match_score": 60.66,
+    "candidate": {
+      "candidate_id": "C1170",
+      "name": "Chen Williams",
+      "title": "Applied Scientist",
+      "email": "chen.williams.c1170@talentmail.dev",
+      "years_experience": 8,
+      "seniority": "Senior",
+      "current_company": "Twilio",
+      "location": "Remote (Global)",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "Airflow",
+        "Vector Databases",
+        "Spark",
+        "RAG",
+        "LangChain"
+      ],
+      "summary": "Applied Scientist with 8 years of experience, currently at Twilio. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 151200,
+      "availability_weeks": 2
+    },
+    "matched_required": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "RAG",
+      "LangChain",
+      "Vector Databases"
+    ],
+    "missing_required": [
+      "Microservices",
+      "LLMs",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "matched_nice_to_have": [],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 21.82,
+        "score_0_1": 0.545,
+        "reasoning": "6/11 matched [Python, Machine Learning, PyTorch, RAG, LangChain, Vector Databases]; missing [Microservices, LLMs, AWS, Docker, Kubernetes]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 0.0,
+        "score_0_1": 0.0,
+        "reasoning": "0/2 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 7.85,
+        "score_0_1": 0.523,
+        "reasoning": "TF-IDF cosine=0.52 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "8y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 6.0,
+        "score_0_1": 0.6,
+        "reasoning": "Candidate in Remote (Global) prefers remote"
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "match_score": 60.39,
+    "candidate": {
+      "candidate_id": "C1004",
+      "name": "Carlos Ibrahim",
+      "title": "ML Engineer",
+      "email": "carlos.ibrahim.c1004@talentmail.dev",
+      "years_experience": 7,
+      "seniority": "Senior",
+      "current_company": "Postman",
+      "location": "Sydney, Australia",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "Docker",
+        "LangChain",
+        "MLOps"
+      ],
+      "summary": "ML Engineer with 7 years of experience, currently at Postman. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 136800,
+      "availability_weeks": 6
+    },
+    "matched_required": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "LangChain",
+      "Docker"
+    ],
+    "missing_required": [
+      "Microservices",
+      "LLMs",
+      "RAG",
+      "Vector Databases",
+      "AWS",
+      "Kubernetes"
+    ],
+    "matched_nice_to_have": [
+      "MLOps"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 18.18,
+        "score_0_1": 0.455,
+        "reasoning": "5/11 matched [Python, Machine Learning, PyTorch, LangChain, Docker]; missing [Microservices, LLMs, RAG, Vector Databases, AWS, Kubernetes]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 5.0,
+        "score_0_1": 0.5,
+        "reasoning": "1/2 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 8.2,
+        "score_0_1": 0.547,
+        "reasoning": "TF-IDF cosine=0.55 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "7y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 4.0,
+        "score_0_1": 0.4,
+        "reasoning": "Different locations: JD=Bangalore, candidate=Sydney, Australia"
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "match_score": 58.96,
+    "candidate": {
+      "candidate_id": "C1133",
+      "name": "Olivia Verma",
+      "title": "Senior ML Engineer",
+      "email": "olivia.verma.c1133@talentmail.dev",
+      "years_experience": 7,
+      "seniority": "Senior",
+      "current_company": "Dunzo",
+      "location": "Mumbai, India",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "Spark",
+        "TensorFlow",
+        "RAG",
+        "LLMs",
+        "Docker",
+        "Airflow"
+      ],
+      "summary": "Senior ML Engineer with 7 years of experience, currently at Dunzo. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 136800,
+      "availability_weeks": 6
+    },
+    "matched_required": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "LLMs",
+      "RAG",
+      "Docker"
+    ],
+    "missing_required": [
+      "Microservices",
+      "LangChain",
+      "Vector Databases",
+      "AWS",
+      "Kubernetes"
+    ],
+    "matched_nice_to_have": [],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 21.82,
+        "score_0_1": 0.545,
+        "reasoning": "6/11 matched [Python, Machine Learning, PyTorch, LLMs, RAG, Docker]; missing [Microservices, LangChain, Vector Databases, AWS, Kubernetes]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 0.0,
+        "score_0_1": 0.0,
+        "reasoning": "0/2 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 8.14,
+        "score_0_1": 0.543,
+        "reasoning": "TF-IDF cosine=0.54 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "7y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 4.0,
+        "score_0_1": 0.4,
+        "reasoning": "Different locations: JD=Bangalore, candidate=Mumbai, India"
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "match_score": 58.29,
+    "candidate": {
+      "candidate_id": "C1010",
+      "name": "Aditya Santos",
+      "title": "Senior ML Engineer",
+      "email": "aditya.santos.c1010@talentmail.dev",
+      "years_experience": 7,
+      "seniority": "Senior",
+      "current_company": "Swiggy",
+      "location": "Remote (US)",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "Docker",
+        "Spark",
+        "Hugging Face",
+        "MLOps",
+        "FastAPI"
+      ],
+      "summary": "Senior ML Engineer with 7 years of experience, currently at Swiggy. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 136800,
+      "availability_weeks": 2
+    },
+    "matched_required": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "Docker"
+    ],
+    "missing_required": [
+      "Microservices",
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "Vector Databases",
+      "AWS",
+      "Kubernetes"
+    ],
+    "matched_nice_to_have": [
+      "MLOps"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 14.55,
+        "score_0_1": 0.364,
+        "reasoning": "4/11 matched [Python, Machine Learning, PyTorch, Docker]; missing [Microservices, LLMs, RAG, LangChain, Vector Databases, AWS, Kubernetes]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 5.0,
+        "score_0_1": 0.5,
+        "reasoning": "1/2 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 7.74,
+        "score_0_1": 0.516,
+        "reasoning": "TF-IDF cosine=0.52 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "7y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 6.0,
+        "score_0_1": 0.6,
+        "reasoning": "Candidate in Remote (US) prefers remote"
+      }
+    ]
+  }
+]

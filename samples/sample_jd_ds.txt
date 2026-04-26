@@ -1,0 +1,28 @@
+Senior Data Scientist — Growth Analytics
+
+Location: Remote (US)
+
+About the role
+We're scaling our B2B SaaS and need a Senior Data Scientist to own the
+growth analytics function — from experimentation infra to causal impact
+studies on pricing, onboarding, and retention.
+
+What you will do
+- Design and analyze A/B tests across web, product, and lifecycle emails
+- Build causal models to estimate the incremental impact of growth bets
+- Partner closely with Product and Marketing leadership on roadmap
+
+Required qualifications
+- 5+ years of experience as a Data Scientist or similar role
+- Strong Python, SQL, and Statistics
+- Hands-on A/B Testing and Causal Inference
+- Pandas, Scikit-learn, XGBoost
+- Comfort presenting to non-technical stakeholders
+
+Nice to have
+- Airflow, dbt, Snowflake
+- Deep Learning exposure
+- Prior experience in B2B SaaS or fintech
+
+Compensation: $170k-$210k
+Work mode: Remote

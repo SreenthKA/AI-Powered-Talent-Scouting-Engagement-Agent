@@ -1,0 +1,37 @@
+{
+  "jd_id": "JD-54A2E5D1",
+  "title": "Senior Backend Engineer \u2014 Payments Platform",
+  "role_family": "Backend Engineer",
+  "location": "Bangalore (Hybrid)",
+  "created_by": "ADMIN-001",
+  "created_at": "2026-04-26T08:53:24.219166+00:00",
+  "raw_text": "Senior Backend Engineer \u2014 Payments Platform\n\nLocation: Bangalore (Hybrid)\n\nAbout the role\nWe are building the next generation of our payments platform at scale,\nprocessing millions of transactions daily. We are looking for a Senior\nBackend Engineer with 5+ years of experience to own critical services\nend-to-end.\n\nWhat you will do\n- Design, build, and operate high-throughput services in Python\n- Own service reliability, SLOs, and on-call rotations\n- Collaborate with PMs and product engineers to ship roadmap features\n\nRequired qualifications\n- 5+ years of professional software engineering experience\n- Strong Python and FastAPI experience\n- PostgreSQL, Redis, Kafka\n- AWS and Docker in production\n- Solid understanding of REST APIs and Microservices\n\nNice to have\n- Kubernetes, Terraform\n- gRPC, GraphQL\n- Experience in fintech or payments\n\nCompensation: $120k-$160k",
+  "parsed": {
+    "title": "Senior Backend Engineer \u2014 Payments Platform",
+    "role_family": "Backend Engineer",
+    "seniority": "Senior",
+    "min_years": 5,
+    "max_years": null,
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "REST APIs",
+      "Microservices",
+      "Kafka",
+      "PostgreSQL",
+      "Redis",
+      "AWS",
+      "Docker"
+    ],
+    "nice_to_have_skills": [
+      "GraphQL",
+      "gRPC",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "location": "Bangalore (Hybrid)",
+    "work_mode": "hybrid",
+    "salary_min_usd": 120000,
+    "salary_max_usd": 160000
+  }
+}

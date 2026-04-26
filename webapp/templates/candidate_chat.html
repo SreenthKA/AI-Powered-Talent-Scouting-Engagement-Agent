@@ -1,0 +1,227 @@
+{% extends "base.html" %}
+{% block title %}Chat — {{ jd.title }}{% endblock %}
+{% block content %}
+  <p><a href="{{ url_for('candidate_dashboard') }}">← Back to dashboard</a> · <a href="{{ url_for('candidate_job_view', jd_id=jd.jd_id) }}">View JD</a></p>
+  <h1 style="margin-top:0; letter-spacing:-0.02em">{{ jd.title }}</h1>
+  <p class="muted">Chatting with the Deccan AI Experts recruiter · <code>{{ chat.conversation_id }}</code></p>
+
+  <div class="chat-window reveal" id="chat" data-status="{{ chat.chat_status or 'open' }}">
+    <div class="chat-header">
+      <div class="who">
+        <div class="avatar">◆</div>
+        <div>
+          <strong>Recruiter · Deccan AI Experts</strong>
+          <div class="muted" style="font-size:12px">Your replies tell us if this role is right for you.</div>
+        </div>
+      </div>
+      <div class="actions">
+        {% if chat.chat_status != 'closed' %}
+          <button class="btn ghost" id="not-interested-btn" type="button" title="Decline immediately">Not Interested</button>
+          <button class="btn secondary" id="end-chat-btn" type="button" title="End conversation">End Chat</button>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="chat-messages" id="messages">
+      {% for m in chat.messages %}
+        <div class="msg {{ m.sender }}">
+          <div>{{ m.content }}</div>
+          <div class="meta">{{ m.timestamp[:19].replace('T',' ') }}</div>
+        </div>
+      {% endfor %}
+      {% if chat.chat_status == 'closed' %}
+        <div class="closed-rail" id="closed-rail">
+          ✓ Conversation Completed{% if chat.closed_by %} — ended by {{ chat.closed_by }}{% endif %}
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="chat-input" id="composer" {% if chat.chat_status == 'closed' %}style="display:none"{% endif %}>
+      <textarea id="input" placeholder="Type your reply… (Enter to send, Shift+Enter for newline)"></textarea>
+      <button class="btn" id="send">Send</button>
+    </div>
+
+    <div class="chat-locked-bar" id="locked-bar" {% if chat.chat_status != 'closed' %}style="display:none"{% endif %}>
+      <span>This conversation is closed. Your transcript is preserved.</span>
+      <a class="btn ghost" href="{{ url_for('candidate_dashboard') }}">Back to dashboard</a>
+    </div>
+  </div>
+
+  <div class="card reveal d1" style="margin-top:18px" id="status-card">
+    <h3 style="margin-top:0">Live interest assessment</h3>
+    <div id="status-body">
+      {% if chat.interest_status == 'GREEN' %}
+        <span class="badge green"><span class="dot"></span>INTERESTED</span>
+      {% elif chat.interest_status == 'RED' %}
+        <span class="badge red"><span class="dot"></span>NOT INTERESTED</span>
+      {% else %}
+        <span class="badge pending"><span class="dot"></span>PENDING — gathering signal</span>
+      {% endif %}
+      <p class="muted" id="status-reason" style="margin-top:10px">
+        {{ chat.classification_reason or "Classification runs automatically as you reply." }}
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const messages = document.getElementById('messages');
+    const input = document.getElementById('input');
+    const sendBtn = document.getElementById('send');
+    const notInterestedBtn = document.getElementById('not-interested-btn');
+    const endChatBtn = document.getElementById('end-chat-btn');
+    const composer = document.getElementById('composer');
+    const lockedBar = document.getElementById('locked-bar');
+    const statusBody = document.getElementById('status-body');
+    const chatBox = document.getElementById('chat');
+
+    function scrollToBottom() {
+      requestAnimationFrame(() => { messages.scrollTop = messages.scrollHeight; });
+    }
+    scrollToBottom();
+
+    function appendMessage(m) {
+      const el = document.createElement('div');
+      el.className = 'msg ' + m.sender;
+      const body = document.createElement('div');
+      body.textContent = m.content;
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.textContent = (m.timestamp || '').slice(0,19).replace('T',' ');
+      el.appendChild(body);
+      el.appendChild(meta);
+      messages.appendChild(el);
+      scrollToBottom();
+    }
+
+    function showTyping() {
+      const t = document.createElement('div');
+      t.className = 'typing';
+      t.id = 'typing-indicator';
+      t.innerHTML = '<span></span><span></span><span></span>';
+      messages.appendChild(t);
+      scrollToBottom();
+    }
+    function hideTyping() {
+      const t = document.getElementById('typing-indicator');
+      if (t) t.remove();
+    }
+
+    function renderStatus(status, reason) {
+      const badge = status === 'GREEN'
+        ? '<span class="badge green"><span class="dot"></span>INTERESTED</span>'
+        : status === 'RED'
+          ? '<span class="badge red"><span class="dot"></span>NOT INTERESTED</span>'
+          : '<span class="badge pending"><span class="dot"></span>PENDING — gathering signal</span>';
+      statusBody.innerHTML = badge + '<p class="muted" style="margin-top:10px">'
+        + (reason ? reason : 'Classification runs automatically as you reply.') + '</p>';
+    }
+
+    function lockChat(closedBy) {
+      chatBox.dataset.status = 'closed';
+      composer.style.display = 'none';
+      lockedBar.style.display = 'flex';
+      if (notInterestedBtn) notInterestedBtn.remove();
+      if (endChatBtn) endChatBtn.remove();
+      // Inject the completion rail
+      if (!document.getElementById('closed-rail')) {
+        const rail = document.createElement('div');
+        rail.className = 'closed-rail';
+        rail.id = 'closed-rail';
+        rail.textContent = '✓ Conversation Completed' + (closedBy ? ' — ended by ' + closedBy : '');
+        messages.appendChild(rail);
+        scrollToBottom();
+      }
+    }
+
+    async function send() {
+      if (chatBox.dataset.status === 'closed') return;
+      const content = input.value.trim();
+      if (!content) return;
+      sendBtn.disabled = true;
+      input.value = '';
+      appendMessage({sender: 'candidate', content, timestamp: new Date().toISOString()});
+      showTyping();
+
+      try {
+        const res = await fetch("{{ url_for('candidate_chat_send', jd_id=jd.jd_id) }}", {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({content}),
+        });
+        if (res.status === 409) {
+          const data = await res.json();
+          hideTyping();
+          lockChat(data.closed_by || 'agent');
+          return;
+        }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        setTimeout(() => {
+          hideTyping();
+          appendMessage(data.recruiter_message);
+          if (data.closing_message) {
+            // Slight pause to make the closing message feel deliberate
+            setTimeout(() => appendMessage(data.closing_message), 350);
+          }
+          renderStatus(data.interest_status, data.interest_reason);
+          if (data.chat_status === 'closed') {
+            setTimeout(() => lockChat(data.closed_by || 'agent'), 700);
+          }
+        }, 350);
+      } catch (e) {
+        hideTyping();
+        appendMessage({sender: 'recruiter',
+                       content: '[Connection error — please try again.]',
+                       timestamp: new Date().toISOString()});
+      } finally {
+        sendBtn.disabled = false;
+        input.focus();
+      }
+    }
+
+    if (sendBtn) sendBtn.addEventListener('click', send);
+    if (input) input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+    });
+
+    // Hard-decline button: marks NOT INTERESTED + locks the chat.
+    if (notInterestedBtn) {
+      notInterestedBtn.addEventListener('click', async () => {
+        if (!confirm('Mark this role as Not Interested? This will close the conversation.')) return;
+        notInterestedBtn.disabled = true;
+        try {
+          const res = await fetch("{{ url_for('candidate_chat_decline', jd_id=jd.jd_id) }}", {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+          });
+          if (res.ok) {
+            const data = await res.json();
+            renderStatus(data.interest_status, data.interest_reason);
+            lockChat(data.closed_by || 'candidate');
+          }
+        } catch (e) { notInterestedBtn.disabled = false; }
+      });
+    }
+
+    // End Chat: lock without changing the interest verdict (final classify).
+    if (endChatBtn) {
+      endChatBtn.addEventListener('click', async () => {
+        if (!confirm('End this conversation? Your transcript will be saved but you cannot continue.')) return;
+        endChatBtn.disabled = true;
+        try {
+          const res = await fetch("{{ url_for('candidate_chat_end', jd_id=jd.jd_id) }}", {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+          });
+          if (res.ok) {
+            const data = await res.json();
+            renderStatus(data.interest_status, data.interest_reason);
+            lockChat(data.closed_by || 'candidate');
+          }
+        } catch (e) { endChatBtn.disabled = false; }
+      });
+    }
+
+    if (input) input.focus();
+  </script>
+{% endblock %}

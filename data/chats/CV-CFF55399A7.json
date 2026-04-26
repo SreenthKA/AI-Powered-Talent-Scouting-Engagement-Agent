@@ -1,0 +1,168 @@
+{
+  "conversation_id": "CV-CFF55399A7",
+  "candidate_id": "C1120",
+  "jd_id": "JD-54A2E5D1",
+  "created_at": "2026-04-26T08:53:24.282259+00:00",
+  "updated_at": "2026-04-26T08:54:17.332372+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-E3C1BEFB",
+      "sender": "recruiter",
+      "content": "Hi Wei, I saw you're a Senior Backend Engineer at TCS with 6 years of experience and a strong Python background. Are you up for a quick chat about the Senior Backend Engineer role at Deccan AI Experts?",
+      "timestamp": "2026-04-26T08:53:25.281091+00:00"
+    },
+    {
+      "message_id": "MSG-409DF659",
+      "sender": "candidate",
+      "content": "Hey \ud83d\udc4b yes I am",
+      "timestamp": "2026-04-26T08:53:25.294457+00:00"
+    },
+    {
+      "message_id": "MSG-FF47B6F6",
+      "sender": "recruiter",
+      "content": "Thanks \ud83d\udc4d \u2014 that's great. What's next for you in your career, and what would make this Senior Backend Engineer role exciting for you?",
+      "timestamp": "2026-04-26T08:53:26.219601+00:00"
+    },
+    {
+      "message_id": "MSG-466CB7F8",
+      "sender": "candidate",
+      "content": "Pretty cool, my mum makes the best biryani",
+      "timestamp": "2026-04-26T08:53:27.726356+00:00"
+    },
+    {
+      "message_id": "MSG-AEA38F23",
+      "sender": "recruiter",
+      "content": "Biryani sounds delicious \ud83d\ude42. I'd love to understand what you're looking for in your next role, though. What are your top priorities in a new position?",
+      "timestamp": "2026-04-26T08:53:28.650405+00:00"
+    },
+    {
+      "message_id": "MSG-524588FE",
+      "sender": "candidate",
+      "content": "Honestly I want growth \u2014 bigger systems, sharper engineers around me, more autonomy.",
+      "timestamp": "2026-04-26T08:53:30.768026+00:00"
+    },
+    {
+      "message_id": "MSG-06CD6ECA",
+      "sender": "recruiter",
+      "content": "Got it \ud83d\udc4d that makes sense. One thing I'm curious about \u2014 are you open to relocating to Bangalore for this role, and what are your thoughts on the compensation?",
+      "timestamp": "2026-04-26T08:53:31.570893+00:00"
+    },
+    {
+      "message_id": "MSG-195F746E",
+      "sender": "candidate",
+      "content": "2 weeks notice ideally. Comp around 130-150 USD.",
+      "timestamp": "2026-04-26T08:53:34.161561+00:00"
+    },
+    {
+      "message_id": "MSG-C8CF7322",
+      "sender": "recruiter",
+      "content": "2 weeks notice \u2014 that's quick, nice. You mentioned comp around $130-150k. Are you open to relocating to Bangalore for this role?",
+      "timestamp": "2026-04-26T08:53:35.654015+00:00"
+    },
+    {
+      "message_id": "MSG-95E47499",
+      "sender": "candidate",
+      "content": "Bangalore hybrid is fine, I live nearby anyway",
+      "timestamp": "2026-04-26T08:53:38.015621+00:00"
+    },
+    {
+      "message_id": "MSG-A8324BC2",
+      "sender": "recruiter",
+      "content": "Bangalore hybrid works for you, nice. What's your gut check on this role so far, 1-10?",
+      "timestamp": "2026-04-26T08:53:38.979239+00:00"
+    },
+    {
+      "message_id": "MSG-A3C40478",
+      "sender": "candidate",
+      "content": "Maybe 8 out of 10",
+      "timestamp": "2026-04-26T08:53:41.369155+00:00"
+    },
+    {
+      "message_id": "MSG-DB153DFF",
+      "sender": "recruiter",
+      "content": "8 out of 10 \u2014 that's a great start. Any questions about the role, team, or anything else before we wrap up?",
+      "timestamp": "2026-04-26T08:53:42.186691+00:00"
+    },
+    {
+      "message_id": "MSG-308B9311",
+      "sender": "candidate",
+      "content": "Yes \u2014 what does the interview process look like?",
+      "timestamp": "2026-04-26T08:53:49.368323+00:00"
+    },
+    {
+      "message_id": "MSG-63B9CDE2",
+      "sender": "recruiter",
+      "content": "The JD doesn't spell out the interview process \u2014 I can flag it for the hiring team.",
+      "timestamp": "2026-04-26T08:53:56.590581+00:00"
+    },
+    {
+      "message_id": "MSG-43708E37",
+      "sender": "candidate",
+      "content": "Got it, no more questions thanks!",
+      "timestamp": "2026-04-26T08:54:03.345838+00:00"
+    },
+    {
+      "message_id": "MSG-FE4CADDE",
+      "sender": "recruiter",
+      "content": "Thanks for chatting with me, Wei. I'll make sure to pass on your interest to the team. We'll be in touch soon.",
+      "timestamp": "2026-04-26T08:54:11.674585+00:00"
+    },
+    {
+      "message_id": "MSG-2A17CE3A",
+      "sender": "recruiter",
+      "content": "Amazing \u2014 thanks for the great chat, Wei \u2728. I've got everything I need from my side. I'll loop our hiring team in today and come back to you with concrete next steps very soon. Talk soon!",
+      "timestamp": "2026-04-26T08:54:17.331675+00:00"
+    }
+  ],
+  "interest_status": "GREEN",
+  "classification_reason": "Candidate expressed interest in the role with a self-rated interest of 8/10 and discussed priorities and compensation",
+  "chat_status": "closed",
+  "closed_by": "agent",
+  "closure_reason": "Agent closed: phase=closed, qa_done=True, interest=GREEN. Candidate expressed interest in the role with a self-rated interest of 8/10 and discussed priorities and compensation",
+  "closed_at": "2026-04-26T08:54:17.332372+00:00",
+  "state": {
+    "phase": "closed",
+    "phase_history": [
+      "opening",
+      "motivation",
+      "logistics",
+      "interest_rating",
+      "candidate_qa"
+    ],
+    "clarify_count": {
+      "opening": 1,
+      "motivation": 1,
+      "logistics": 1,
+      "interest_rating": 0,
+      "candidate_qa": 1,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": "growth, bigger systems, sharper engineers, autonomy",
+      "notice_period": "2 weeks",
+      "compensation": "$130-150k",
+      "relocation": "willing",
+      "interest_rating": 8,
+      "concerns": [],
+      "candidate_questions": [
+        "what does the interview process look like?"
+      ],
+      "negative_signals": [],
+      "positive_signals": [
+        "open to chat",
+        "looking for growth",
+        "bigger systems",
+        "sharper engineers",
+        "autonomy",
+        "open to discussing compensation and notice period",
+        "Bangalore hybrid is fine",
+        "lives nearby",
+        "interest rating of 8"
+      ]
+    },
+    "explicit_decline": false,
+    "qa_done": true
+  },
+  "interest_score": 80.0,
+  "interest_source": "llm"
+}

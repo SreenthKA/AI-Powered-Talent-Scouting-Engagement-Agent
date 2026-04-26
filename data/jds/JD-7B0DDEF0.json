@@ -1,0 +1,38 @@
+{
+  "jd_id": "JD-7B0DDEF0",
+  "title": "Senior ML Engineer \u2014 LLM Applications",
+  "role_family": "ML Engineer",
+  "location": "Remote (Global)",
+  "created_by": "ADMIN-001",
+  "created_at": "2026-04-26T17:47:20.711293+00:00",
+  "raw_text": "Senior ML Engineer \u2014 LLM Applications\r\n\r\nLocation: Remote (Global)\r\n\r\nAbout the role\r\nWe're building an applied-AI platform on top of LLMs and vector search.\r\nLooking for a Senior ML Engineer who has shipped RAG systems to production.\r\n\r\nRequired qualifications\r\n- 4+ years of ML engineering experience\r\n- Strong Python and PyTorch\r\n- Hands-on with LLMs, RAG, and Vector Databases\r\n- MLOps: Docker, AWS, Airflow\r\n- Solid SQL\r\n\r\nNice to have\r\n- Hugging Face, LangChain\r\n- FastAPI, Kubernetes\r\n- Experience deploying production LLM systems\r\n\r\nCompensation: $160k-$220k\r\nWork mode: Remote",
+  "parsed": {
+    "title": "Senior ML Engineer \u2014 LLM Applications",
+    "role_family": "ML Engineer",
+    "seniority": "Senior",
+    "min_years": 4,
+    "max_years": null,
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "RAG",
+      "Vector Databases",
+      "MLOps",
+      "Airflow",
+      "SQL",
+      "AWS",
+      "Docker"
+    ],
+    "nice_to_have_skills": [
+      "FastAPI",
+      "Hugging Face",
+      "LangChain",
+      "Kubernetes"
+    ],
+    "location": "Remote (Global)",
+    "work_mode": "remote",
+    "salary_min_usd": 160000,
+    "salary_max_usd": 220000
+  }
+}

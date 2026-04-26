@@ -1,0 +1,121 @@
+{
+  "conversation_id": "CV-E094E3105E",
+  "candidate_id": "C1133",
+  "jd_id": "JD-320B5A44",
+  "created_at": "2026-04-26T11:27:40.317805+00:00",
+  "updated_at": "2026-04-26T11:30:51.909742+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-06B53908",
+      "sender": "recruiter",
+      "content": "Hi Olivia, I saw you're a Senior ML Engineer at Dunzo with 7 years of experience in Python and PyTorch. Are you up for a quick chat about our Senior AI Engineer role?",
+      "timestamp": "2026-04-26T11:27:41.547842+00:00"
+    },
+    {
+      "message_id": "MSG-94F9E009",
+      "sender": "candidate",
+      "content": "yes i am interested",
+      "timestamp": "2026-04-26T11:28:01.593506+00:00"
+    },
+    {
+      "message_id": "MSG-2435A0DF",
+      "sender": "recruiter",
+      "content": "That's great, Olivia \ud83d\ude42. What are you looking for next in your career that this Senior AI Engineer role could offer?",
+      "timestamp": "2026-04-26T11:28:02.525842+00:00"
+    },
+    {
+      "message_id": "MSG-0D86AF91",
+      "sender": "candidate",
+      "content": "great tech and working with advanced AI tech and skilled collegue there",
+      "timestamp": "2026-04-26T11:29:26.463515+00:00"
+    },
+    {
+      "message_id": "MSG-0B24DD5C",
+      "sender": "recruiter",
+      "content": "Great tech and working with skilled colleagues are key. Cool \u2014 quick logistics one then, if that's okay: what's your current notice period looking like?",
+      "timestamp": "2026-04-26T11:29:27.438293+00:00"
+    },
+    {
+      "message_id": "MSG-401CDF82",
+      "sender": "candidate",
+      "content": "2 weeks",
+      "timestamp": "2026-04-26T11:29:38.936339+00:00"
+    },
+    {
+      "message_id": "MSG-F5064306",
+      "sender": "recruiter",
+      "content": "2 weeks notice \u2014 that's quick, nice. What about compensation, are you still looking at around $136,800?",
+      "timestamp": "2026-04-26T11:29:39.899012+00:00"
+    },
+    {
+      "message_id": "MSG-1B65CFBC",
+      "sender": "candidate",
+      "content": "yes",
+      "timestamp": "2026-04-26T11:29:58.783487+00:00"
+    },
+    {
+      "message_id": "MSG-0A509966",
+      "sender": "recruiter",
+      "content": "Before we wrap up \u2014 do you have any questions about the role, the team, or anything else you'd like me to clarify?",
+      "timestamp": "2026-04-26T11:30:07.677622+00:00"
+    },
+    {
+      "message_id": "MSG-E73A76FF",
+      "sender": "candidate",
+      "content": "no",
+      "timestamp": "2026-04-26T11:30:34.025070+00:00"
+    },
+    {
+      "message_id": "MSG-471FBA85",
+      "sender": "recruiter",
+      "content": "Thanks for the great chat, Olivia \u2014 I'll loop in our hiring team and circle back with concrete next steps.",
+      "timestamp": "2026-04-26T11:30:43.254997+00:00"
+    },
+    {
+      "message_id": "MSG-A6E4C843",
+      "sender": "recruiter",
+      "content": "Thanks for the thoughtful conversation, Olivia. I'll take this back to the hiring team and we'll be in touch with next steps. Appreciate your time today.",
+      "timestamp": "2026-04-26T11:30:51.908967+00:00"
+    }
+  ],
+  "interest_status": "GREEN",
+  "classification_reason": "Signal-based score 83.3/100. 2 positive, 0 negative, 0 hedge signals",
+  "chat_status": "closed",
+  "closed_by": "agent",
+  "closure_reason": "Agent closed: phase=candidate_qa, qa_done=True, interest=GREEN. Signal-based score 83.3/100. 2 positive, 0 negative, 0 hedge signals",
+  "closed_at": "2026-04-26T11:30:51.909742+00:00",
+  "state": {
+    "phase": "candidate_qa",
+    "phase_history": [
+      "opening"
+    ],
+    "clarify_count": {
+      "opening": 2,
+      "motivation": 0,
+      "logistics": 1,
+      "interest_rating": 0,
+      "candidate_qa": 0,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": "great tech and advanced AI",
+      "notice_period": "2 weeks",
+      "compensation": "$136,800",
+      "relocation": null,
+      "interest_rating": null,
+      "concerns": [],
+      "candidate_questions": [],
+      "negative_signals": [],
+      "positive_signals": [
+        "interested in the role",
+        "interested",
+        "great tech and advanced AI",
+        "interested in great tech and skilled colleagues"
+      ]
+    },
+    "explicit_decline": false,
+    "qa_done": true
+  },
+  "interest_score": 83.33,
+  "interest_source": "rule-based"
+}

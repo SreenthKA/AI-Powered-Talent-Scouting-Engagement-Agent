@@ -1,0 +1,254 @@
+[
+  {
+    "rank": 1,
+    "match_score": 72.42,
+    "candidate": {
+      "candidate_id": "C1133",
+      "name": "Olivia Verma",
+      "title": "Senior ML Engineer",
+      "email": "olivia.verma.c1133@talentmail.dev",
+      "years_experience": 7,
+      "seniority": "Senior",
+      "current_company": "Dunzo",
+      "location": "Mumbai, India",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "Spark",
+        "TensorFlow",
+        "RAG",
+        "LLMs",
+        "Docker",
+        "Airflow"
+      ],
+      "summary": "Senior ML Engineer with 7 years of experience, currently at Dunzo. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 136800,
+      "availability_weeks": 6
+    },
+    "matched_required": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "RAG",
+      "Airflow",
+      "SQL",
+      "Docker"
+    ],
+    "missing_required": [
+      "Vector Databases",
+      "MLOps",
+      "AWS"
+    ],
+    "matched_nice_to_have": [],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 28.0,
+        "score_0_1": 0.7,
+        "reasoning": "7/10 matched [Python, PyTorch, LLMs, RAG, Airflow, SQL, Docker]; missing [Vector Databases, MLOps, AWS]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 0.0,
+        "score_0_1": 0.0,
+        "reasoning": "0/4 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 10.92,
+        "score_0_1": 0.728,
+        "reasoning": "TF-IDF cosine=0.73 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "7y experience meets 4y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 8.5,
+        "score_0_1": 0.85,
+        "reasoning": "JD remote, candidate prefers onsite"
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "match_score": 70.49,
+    "candidate": {
+      "candidate_id": "C1010",
+      "name": "Aditya Santos",
+      "title": "Senior ML Engineer",
+      "email": "aditya.santos.c1010@talentmail.dev",
+      "years_experience": 7,
+      "seniority": "Senior",
+      "current_company": "Swiggy",
+      "location": "Remote (US)",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "Docker",
+        "Spark",
+        "Hugging Face",
+        "MLOps",
+        "FastAPI"
+      ],
+      "summary": "Senior ML Engineer with 7 years of experience, currently at Swiggy. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 136800,
+      "availability_weeks": 2
+    },
+    "matched_required": [
+      "Python",
+      "PyTorch",
+      "MLOps",
+      "SQL",
+      "Docker"
+    ],
+    "missing_required": [
+      "LLMs",
+      "RAG",
+      "Vector Databases",
+      "Airflow",
+      "AWS"
+    ],
+    "matched_nice_to_have": [
+      "FastAPI",
+      "Hugging Face"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 20.0,
+        "score_0_1": 0.5,
+        "reasoning": "5/10 matched [Python, PyTorch, MLOps, SQL, Docker]; missing [LLMs, RAG, Vector Databases, Airflow, AWS]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 5.0,
+        "score_0_1": 0.5,
+        "reasoning": "2/4 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 10.49,
+        "score_0_1": 0.699,
+        "reasoning": "TF-IDF cosine=0.70 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "7y experience meets 4y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both remote"
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "match_score": 68.45,
+    "candidate": {
+      "candidate_id": "C1170",
+      "name": "Chen Williams",
+      "title": "Applied Scientist",
+      "email": "chen.williams.c1170@talentmail.dev",
+      "years_experience": 8,
+      "seniority": "Senior",
+      "current_company": "Twilio",
+      "location": "Remote (Global)",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL",
+        "Git",
+        "Airflow",
+        "Vector Databases",
+        "Spark",
+        "RAG",
+        "LangChain"
+      ],
+      "summary": "Applied Scientist with 8 years of experience, currently at Twilio. Strong in Python, Machine Learning, PyTorch, SQL.",
+      "expected_salary_usd": 151200,
+      "availability_weeks": 2
+    },
+    "matched_required": [
+      "Python",
+      "PyTorch",
+      "RAG",
+      "Vector Databases",
+      "Airflow",
+      "SQL"
+    ],
+    "missing_required": [
+      "LLMs",
+      "MLOps",
+      "AWS",
+      "Docker"
+    ],
+    "matched_nice_to_have": [
+      "LangChain"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 24.0,
+        "score_0_1": 0.6,
+        "reasoning": "6/10 matched [Python, PyTorch, RAG, Vector Databases, Airflow, SQL]; missing [LLMs, MLOps, AWS, Docker]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 2.5,
+        "score_0_1": 0.25,
+        "reasoning": "1/4 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 6.95,
+        "score_0_1": 0.464,
+        "reasoning": "TF-IDF cosine=0.46 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "8y experience meets 4y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both remote"
+      }
+    ]
+  }
+]

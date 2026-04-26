@@ -1,0 +1,207 @@
+{
+  "conversation_id": "CV-3BE3609A1B",
+  "candidate_id": "C1133",
+  "jd_id": "JD-55404EF3",
+  "created_at": "2026-04-26T17:30:31.587872+00:00",
+  "updated_at": "2026-04-26T17:33:04.415660+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-5C4A61E7",
+      "sender": "recruiter",
+      "content": "Hi Olivia, I saw you're a Senior ML Engineer at Dunzo with 7 years of experience \u2014 nice background. What's your current notice period?",
+      "timestamp": "2026-04-26T17:30:32.780487+00:00"
+    },
+    {
+      "message_id": "MSG-FDA3A4FD",
+      "sender": "candidate",
+      "content": "2 weeks",
+      "timestamp": "2026-04-26T17:30:45.871264+00:00"
+    },
+    {
+      "message_id": "MSG-8699571C",
+      "sender": "recruiter",
+      "content": "2 weeks notice \u2014 that's quick, nice. And on comp, what range are you targeting?",
+      "timestamp": "2026-04-26T17:30:47.255692+00:00"
+    },
+    {
+      "message_id": "MSG-226117BB",
+      "sender": "candidate",
+      "content": "$160k",
+      "timestamp": "2026-04-26T17:31:03.166129+00:00"
+    },
+    {
+      "message_id": "MSG-6E7D5BED",
+      "sender": "recruiter",
+      "content": "Got it, $160k is a good target. Cool \ud83d\udc4d last bit \u2014 would hybrid or fully remote work in this role work for you?",
+      "timestamp": "2026-04-26T17:31:04.548754+00:00"
+    },
+    {
+      "message_id": "MSG-745347B3",
+      "sender": "candidate",
+      "content": "hybrid",
+      "timestamp": "2026-04-26T17:31:19.654329+00:00"
+    },
+    {
+      "message_id": "MSG-D19CEC86",
+      "sender": "recruiter",
+      "content": "Hybrid works for you \u2014 nice. This role is indeed hybrid, so that's a good fit. What's your take on relocating, if needed, for this role?",
+      "timestamp": "2026-04-26T17:31:20.833390+00:00"
+    },
+    {
+      "message_id": "MSG-552D0ED1",
+      "sender": "candidate",
+      "content": "i can relocate",
+      "timestamp": "2026-04-26T17:31:41.623047+00:00"
+    },
+    {
+      "message_id": "MSG-D15680A3",
+      "sender": "recruiter",
+      "content": "You're willing to relocate \u2014 that's great. How would you rate your overall fit for this Senior ML Engineer role on a scale of 1-10?",
+      "timestamp": "2026-04-26T17:31:42.770198+00:00"
+    },
+    {
+      "message_id": "MSG-5FBA423F",
+      "sender": "candidate",
+      "content": "9",
+      "timestamp": "2026-04-26T17:31:53.191421+00:00"
+    },
+    {
+      "message_id": "MSG-BAF30D2F",
+      "sender": "recruiter",
+      "content": "You've got a strong background in ML. How would you rate your proficiency in Python on a scale of 1-10?",
+      "timestamp": "2026-04-26T17:31:54.580124+00:00"
+    },
+    {
+      "message_id": "MSG-394227D4",
+      "sender": "candidate",
+      "content": "8",
+      "timestamp": "2026-04-26T17:31:59.316941+00:00"
+    },
+    {
+      "message_id": "MSG-264A1E41",
+      "sender": "recruiter",
+      "content": "You've rated your Python skills an 8. And on the core skills for this role, how would you self-rate yourself 1\u201310 each?",
+      "timestamp": "2026-04-26T17:32:00.567113+00:00"
+    },
+    {
+      "message_id": "MSG-CC753FBE",
+      "sender": "candidate",
+      "content": "9",
+      "timestamp": "2026-04-26T17:32:10.171350+00:00"
+    },
+    {
+      "message_id": "MSG-7A25AFCA",
+      "sender": "recruiter",
+      "content": "You've rated your overall core skills a 9. Can you break down your self-rating, specifically for PyTorch and LLMs?",
+      "timestamp": "2026-04-26T17:32:11.418349+00:00"
+    },
+    {
+      "message_id": "MSG-3363759A",
+      "sender": "candidate",
+      "content": "pytorch - 8\nLLMs - 10",
+      "timestamp": "2026-04-26T17:32:28.650809+00:00"
+    },
+    {
+      "message_id": "MSG-208572F0",
+      "sender": "recruiter",
+      "content": "You've shared a lot about your skills and fit. What questions do you have about the Senior ML Engineer role or our team?",
+      "timestamp": "2026-04-26T17:32:30.251180+00:00"
+    },
+    {
+      "message_id": "MSG-70051FDA",
+      "sender": "candidate",
+      "content": "no questions",
+      "timestamp": "2026-04-26T17:33:01.893883+00:00"
+    },
+    {
+      "message_id": "MSG-4FFFD96C",
+      "sender": "recruiter",
+      "content": "Thanks for sharing your thoughts, Olivia. We'll be in touch soon to discuss the next steps. Have a great day!",
+      "timestamp": "2026-04-26T17:33:03.384677+00:00"
+    },
+    {
+      "message_id": "MSG-7734E7FE",
+      "sender": "recruiter",
+      "content": "Amazing \u2014 thanks for the great chat, Olivia \u2728. I've got everything I need from my side. I'll loop our hiring team in today and come back to you with concrete next steps very soon. Talk soon!",
+      "timestamp": "2026-04-26T17:33:04.415018+00:00"
+    }
+  ],
+  "interest_status": "GREEN",
+  "classification_reason": "Candidate has a strong background in ML, high self-rated skills, and is willing to relocate.",
+  "chat_status": "closed",
+  "closed_by": "agent",
+  "closure_reason": "Agent closed: phase=closed, qa_done=True, interest=GREEN. Candidate has a strong background in ML, high self-rated skills, and is willing to relocate.",
+  "closed_at": "2026-04-26T17:33:04.415660+00:00",
+  "state": {
+    "phase": "closed",
+    "phase_history": [
+      "opening",
+      "motivation",
+      "tech_fit",
+      "candidate_qa"
+    ],
+    "clarify_count": {
+      "opening": 3,
+      "motivation": 3,
+      "tech_fit": 2,
+      "logistics": 0,
+      "self_rating": 0,
+      "candidate_qa": 0,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": "not explicitly stated",
+      "tech_fit_summary": "Strong background in ML, 7 years of experience, rated PyTorch 8 and LLMs 10",
+      "notice_period": "2 weeks",
+      "compensation": "$160k",
+      "relocation": "willing",
+      "interest_rating": 9,
+      "skill_ratings": [
+        {
+          "skill": "Python",
+          "rating": "8/10",
+          "note": "candidate self-rated"
+        },
+        {
+          "skill": "PyTorch",
+          "rating": "8/10",
+          "note": "candidate self-rated"
+        },
+        {
+          "skill": "LLMs",
+          "rating": "10/10",
+          "note": "candidate self-rated"
+        }
+      ],
+      "confidence_signals": [
+        "overall fit rating: 9"
+      ],
+      "concerns": [],
+      "candidate_questions": [],
+      "negative_signals": [],
+      "positive_signals": [
+        "7 years of experience",
+        "2 weeks notice period",
+        "open to hybrid setup",
+        "willing to relocate",
+        "strong background in ML"
+      ],
+      "recruiter_notes": "Olivia Verma, Senior ML Engineer at Dunzo, 7 years of experience, 2 weeks notice period, targeting $160k comp, open to hybrid setup, willing to relocate, overall fit rating: 9, strong in PyTorch and LLMs"
+    },
+    "explicit_decline": false,
+    "qa_done": true,
+    "questions_asked": [
+      "what's your current notice period?",
+      "what's your expected compensation for this role?",
+      "Would you be open to a hybrid or fully remote work setup in this role?",
+      "this role is hybrid \u2014 would that work for you?",
+      "How would you rate your overall fit for this Senior ML Engineer role on a scale of 1-10?",
+      "How would you rate your proficiency in Python on a scale of 1-10?",
+      "and on the core skills for this role, how would you self-rate yourself 1\u201310 each?",
+      "Can you break down your self-rating of 9 for the core skills, specifically for PyTorch and LLMs?"
+    ],
+    "jd_questions_answered": 0
+  },
+  "interest_score": 90.0,
+  "interest_source": "llm"
+}

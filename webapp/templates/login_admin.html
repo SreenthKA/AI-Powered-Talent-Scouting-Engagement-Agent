@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Admin Sign in{% endblock %}
+{% block content %}
+  <form class="form card" method="post" action="{{ url_for('login_admin_submit') }}" autocomplete="off">
+    <h2>Admin Sign in</h2>
+    <p class="muted" style="margin-top:-6px; margin-bottom:18px">Sign in to post JDs and review candidate shortlists.</p>
+    <label>Username</label>
+    <input name="username" autocomplete="off" placeholder="Enter your admin username" required>
+    <label>Password</label>
+    <input name="password" type="password" autocomplete="new-password" placeholder="Enter your password" required>
+    <button class="btn big full" type="submit">Sign in</button>
+    <p class="muted" style="text-align:center; margin-top:18px; font-size:12px">
+      Don't have credentials? <a href="{{ url_for('login_candidate_form') }}">Sign in as a candidate instead</a>.
+    </p>
+  </form>
+{% endblock %}

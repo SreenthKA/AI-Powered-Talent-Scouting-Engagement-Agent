@@ -1,0 +1,22 @@
+Senior ML Engineer — LLM Applications
+
+Location: Remote (Global)
+
+About the role
+We're building an applied-AI platform on top of LLMs and vector search.
+Looking for a Senior ML Engineer who has shipped RAG systems to production.
+
+Required qualifications
+- 4+ years of ML engineering experience
+- Strong Python and PyTorch
+- Hands-on with LLMs, RAG, and Vector Databases
+- MLOps: Docker, AWS, Airflow
+- Solid SQL
+
+Nice to have
+- Hugging Face, LangChain
+- FastAPI, Kubernetes
+- Experience deploying production LLM systems
+
+Compensation: $160k-$220k
+Work mode: Remote

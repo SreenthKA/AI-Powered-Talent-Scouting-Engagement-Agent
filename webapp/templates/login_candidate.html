@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Candidate Sign in{% endblock %}
+{% block content %}
+  <form class="form card" method="post" action="{{ url_for('login_candidate_submit') }}" autocomplete="off">
+    <h2>Candidate Sign in</h2>
+    <p class="muted" style="margin-top:-6px; margin-bottom:18px">Sign in to see roles you've been shortlisted for and chat with the recruiter.</p>
+    <label>Email</label>
+    <input name="email" type="email" autocomplete="off" placeholder="you@talentmail.dev" required>
+    <label>Password</label>
+    <input name="password" type="password" autocomplete="new-password" placeholder="Enter your password" required>
+    <button class="btn big full" type="submit">Sign in</button>
+
+    {% if sample_emails %}
+      <details class="expander" style="margin-top:22px">
+        <summary>Need a demo account?</summary>
+        <p class="muted" style="font-size:12.5px; margin:8px 0">
+          Any email below works. Shared demo password: <code>candidate123</code>.
+        </p>
+        <ul class="muted" style="font-size:12.5px; line-height:1.9; padding-left:18px; margin:6px 0 4px">
+          {% for e in sample_emails %}<li><code>{{ e }}</code></li>{% endfor %}
+        </ul>
+      </details>
+    {% endif %}
+  </form>
+{% endblock %}

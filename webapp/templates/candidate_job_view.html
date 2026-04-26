@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% block title %}{{ jd.title }}{% endblock %}
+{% block content %}
+  <p><a href="{{ url_for('candidate_dashboard') }}">← Back to dashboard</a></p>
+  <h1 style="margin-top:0; letter-spacing:-0.02em">{{ jd.title }}</h1>
+  <p class="muted">
+    {{ jd.parsed.role_family or '—' }} ·
+    {{ jd.parsed.location or 'Location TBD' }} ·
+    {{ jd.parsed.work_mode or 'Work mode TBD' }} ·
+    posted {{ jd.created_at[:10] }}
+  </p>
+
+  <div class="grid-3 reveal">
+    <div class="stat">
+      <span class="label">Your match score</span>
+      <span class="value">{{ '%.1f' % entry.match_score }}/100</span>
+      <div class="score-bar match" style="margin-top:6px"><div style="width:{{ entry.match_score }}%"></div></div>
+    </div>
+    <div class="stat">
+      <span class="label">Status</span>
+      <span class="value" style="font-size:18px">
+        {% if status.status == 'GREEN' %}
+          <span class="badge green"><span class="dot"></span>Interested</span>
+        {% elif status.status == 'RED' %}
+          <span class="badge red"><span class="dot"></span>Not Interested</span>
+        {% else %}
+          <span class="badge pending"><span class="dot"></span>Awaiting</span>
+        {% endif %}
+      </span>
+    </div>
+    <div class="stat">
+      <span class="label">Conversation</span>
+      <span class="value" style="font-size:18px">
+        {% if chat %}{{ chat.messages|length }} msgs{% else %}— not started —{% endif %}
+      </span>
+    </div>
+  </div>
+
+  <div class="grid-2 reveal d1">
+    <div class="card">
+      <h3>About this role</h3>
+      <pre class="jd-render">{{ jd.raw_text }}</pre>
+    </div>
+    <div class="card">
+      <h3>Key facts</h3>
+      <div class="kv">
+        <div class="k">Role family</div><div>{{ jd.parsed.role_family or '—' }}</div>
+        <div class="k">Seniority</div><div>{{ jd.parsed.seniority or '—' }}</div>
+        <div class="k">Experience</div><div>{{ jd.parsed.min_years or '?' }}–{{ jd.parsed.max_years or '?' }} yrs</div>
+        <div class="k">Location</div><div>{{ jd.parsed.location or '—' }}</div>
+        <div class="k">Work mode</div><div>{{ jd.parsed.work_mode or '—' }}</div>
+        {% if jd.parsed.salary_min_usd %}
+          <div class="k">Salary band</div>
+          <div>${{ '{:,}'.format(jd.parsed.salary_min_usd) }} – ${{ '{:,}'.format(jd.parsed.salary_max_usd) }}</div>
+        {% endif %}
+      </div>
+      <h3 style="margin-top:18px">Required skills</h3>
+      <div class="pill-list">
+        {% for s in jd.parsed.required_skills %}
+          {% if s in entry.matched_required %}
+            <span class="pill ok">✓ {{ s }}</span>
+          {% else %}
+            <span class="pill miss">{{ s }}</span>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% if jd.parsed.nice_to_have_skills %}
+        <h3 style="margin-top:14px">Nice to have</h3>
+        <div class="pill-list">
+          {% for s in jd.parsed.nice_to_have_skills %}<span class="pill">{{ s }}</span>{% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="card reveal d2">
+    <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center">
+      <div style="flex:1; min-width:240px">
+        <h3 style="margin:0">Ready to chat with the recruiter?</h3>
+        <p class="muted" style="margin:4px 0 0">A short conversation tells us if this role is right for you. You can exit and come back anytime.</p>
+      </div>
+      {% if chat and chat.chat_status == 'closed' %}
+        <a class="btn ghost big" href="{{ url_for('candidate_chat_view', jd_id=jd.jd_id) }}">View completed conversation →</a>
+      {% elif chat %}
+        <a class="btn big" href="{{ url_for('candidate_chat_view', jd_id=jd.jd_id) }}">Continue chat →</a>
+      {% elif status.status == 'RED' %}
+        <button class="btn ghost big" disabled>You marked this Not Interested</button>
+      {% else %}
+        <form method="post" action="{{ url_for('candidate_express_interest', jd_id=jd.jd_id) }}" style="margin:0">
+          <button class="btn big success" type="submit">I'm Interested →</button>
+        </form>
+        <form method="post" action="{{ url_for('candidate_not_interested', jd_id=jd.jd_id) }}" style="margin:0"
+              onsubmit="return confirm('Mark this role as Not Interested?');">
+          <button class="btn ghost big" type="submit">Not Interested</button>
+        </form>
+      {% endif %}
+    </div>
+  </div>
+{% endblock %}

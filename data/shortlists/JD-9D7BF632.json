@@ -1,0 +1,256 @@
+[
+  {
+    "rank": 1,
+    "match_score": 78.87,
+    "candidate": {
+      "candidate_id": "C1120",
+      "name": "Wei Rao",
+      "title": "Senior Backend Engineer",
+      "email": "wei.rao.c1120@talentmail.dev",
+      "years_experience": 6,
+      "seniority": "Senior",
+      "current_company": "TCS",
+      "location": "Amsterdam, Netherlands",
+      "skills": [
+        "Python",
+        "REST APIs",
+        "PostgreSQL",
+        "Docker",
+        "Git",
+        "Kafka",
+        "Django",
+        "Microservices",
+        "Redis",
+        "AWS",
+        "Kubernetes"
+      ],
+      "summary": "Senior Backend Engineer with 6 years of experience, currently at TCS. Strong in Python, REST APIs, PostgreSQL, Docker.",
+      "expected_salary_usd": 102000,
+      "availability_weeks": 2
+    },
+    "matched_required": [
+      "Python",
+      "REST APIs",
+      "Microservices",
+      "Kafka",
+      "PostgreSQL",
+      "Redis",
+      "AWS",
+      "Docker"
+    ],
+    "missing_required": [
+      "FastAPI"
+    ],
+    "matched_nice_to_have": [
+      "Kubernetes"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 35.56,
+        "score_0_1": 0.889,
+        "reasoning": "8/9 matched [Python, REST APIs, Microservices, Kafka, PostgreSQL, Redis, AWS, Docker]; missing [FastAPI]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 2.5,
+        "score_0_1": 0.25,
+        "reasoning": "1/4 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 11.81,
+        "score_0_1": 0.788,
+        "reasoning": "TF-IDF cosine=0.79 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "6y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 4.0,
+        "score_0_1": 0.4,
+        "reasoning": "Different locations: JD=Bangalore (Hybrid), candidate=Amsterdam, Netherlands"
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "match_score": 75.48,
+    "candidate": {
+      "candidate_id": "C1106",
+      "name": "Amelia Smith",
+      "title": "Staff Backend Engineer",
+      "email": "amelia.smith.c1106@talentmail.dev",
+      "years_experience": 7,
+      "seniority": "Senior",
+      "current_company": "Zoom",
+      "location": "Remote (Global)",
+      "skills": [
+        "Python",
+        "REST APIs",
+        "PostgreSQL",
+        "Docker",
+        "Git",
+        "GraphQL",
+        "FastAPI",
+        "AWS",
+        "gRPC",
+        "Kubernetes"
+      ],
+      "summary": "Staff Backend Engineer with 7 years of experience, currently at Zoom. Strong in Python, REST APIs, PostgreSQL, Docker.",
+      "expected_salary_usd": 114000,
+      "availability_weeks": 4
+    },
+    "matched_required": [
+      "Python",
+      "FastAPI",
+      "REST APIs",
+      "PostgreSQL",
+      "AWS",
+      "Docker"
+    ],
+    "missing_required": [
+      "Microservices",
+      "Kafka",
+      "Redis"
+    ],
+    "matched_nice_to_have": [
+      "GraphQL",
+      "gRPC",
+      "Kubernetes"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 26.67,
+        "score_0_1": 0.667,
+        "reasoning": "6/9 matched [Python, FastAPI, REST APIs, PostgreSQL, AWS, Docker]; missing [Microservices, Kafka, Redis]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 7.5,
+        "score_0_1": 0.75,
+        "reasoning": "3/4 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 10.31,
+        "score_0_1": 0.687,
+        "reasoning": "TF-IDF cosine=0.69 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "7y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 6.0,
+        "score_0_1": 0.6,
+        "reasoning": "Candidate in Remote (Global) prefers remote"
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "match_score": 70.41,
+    "candidate": {
+      "candidate_id": "C1017",
+      "name": "Lucia Davis",
+      "title": "Staff Backend Engineer",
+      "email": "lucia.davis.c1017@talentmail.dev",
+      "years_experience": 6,
+      "seniority": "Senior",
+      "current_company": "Databricks",
+      "location": "Amsterdam, Netherlands",
+      "skills": [
+        "Python",
+        "REST APIs",
+        "PostgreSQL",
+        "Docker",
+        "Git",
+        "GraphQL",
+        "Kubernetes",
+        "AWS",
+        "Kafka",
+        "RabbitMQ",
+        "Go"
+      ],
+      "summary": "Staff Backend Engineer with 6 years of experience, currently at Databricks. Strong in Python, REST APIs, PostgreSQL, Docker.",
+      "expected_salary_usd": 102000,
+      "availability_weeks": 6
+    },
+    "matched_required": [
+      "Python",
+      "REST APIs",
+      "Kafka",
+      "PostgreSQL",
+      "AWS",
+      "Docker"
+    ],
+    "missing_required": [
+      "FastAPI",
+      "Microservices",
+      "Redis"
+    ],
+    "matched_nice_to_have": [
+      "GraphQL",
+      "Kubernetes"
+    ],
+    "breakdown": [
+      {
+        "component": "Required skills",
+        "points": 26.67,
+        "score_0_1": 0.667,
+        "reasoning": "6/9 matched [Python, REST APIs, Kafka, PostgreSQL, AWS, Docker]; missing [FastAPI, Microservices, Redis]"
+      },
+      {
+        "component": "Nice-to-have skills",
+        "points": 5.0,
+        "score_0_1": 0.5,
+        "reasoning": "2/4 matched"
+      },
+      {
+        "component": "Role/title semantic fit",
+        "points": 9.75,
+        "score_0_1": 0.65,
+        "reasoning": "TF-IDF cosine=0.65 between JD and candidate profile"
+      },
+      {
+        "component": "Experience",
+        "points": 15.0,
+        "score_0_1": 1.0,
+        "reasoning": "6y experience meets 5y+ minimum"
+      },
+      {
+        "component": "Seniority",
+        "points": 10.0,
+        "score_0_1": 1.0,
+        "reasoning": "Both are Senior"
+      },
+      {
+        "component": "Location / work-mode",
+        "points": 4.0,
+        "score_0_1": 0.4,
+        "reasoning": "Different locations: JD=Bangalore (Hybrid), candidate=Amsterdam, Netherlands"
+      }
+    ]
+  }
+]

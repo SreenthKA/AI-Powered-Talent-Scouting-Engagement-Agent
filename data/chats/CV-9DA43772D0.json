@@ -1,0 +1,175 @@
+{
+  "conversation_id": "CV-9DA43772D0",
+  "candidate_id": "C1133",
+  "jd_id": "JD-66A096E6",
+  "created_at": "2026-04-26T17:05:16.527621+00:00",
+  "updated_at": "2026-04-26T17:13:10.856727+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-E397F176",
+      "sender": "recruiter",
+      "content": "Hi Olivia, I'm reaching out about a Senior ML Engineer \u2014 LLM Applications role we're hiring for in Remote (Global). Saw your work at Dunzo \u2014 impressive. Would you be open to a quick chat about it?",
+      "timestamp": "2026-04-26T17:05:25.477437+00:00"
+    },
+    {
+      "message_id": "MSG-2A65B485",
+      "sender": "candidate",
+      "content": "yes sure",
+      "timestamp": "2026-04-26T17:05:35.092381+00:00"
+    },
+    {
+      "message_id": "MSG-DD116A3C",
+      "sender": "recruiter",
+      "content": "The role focuses on Python, PyTorch, LLMs, RAG. It's a Senior position (remote). What excites you about a move right now \u2014 or what would need to be true for you to consider it?",
+      "timestamp": "2026-04-26T17:05:44.011374+00:00"
+    },
+    {
+      "message_id": "MSG-6A29D38F",
+      "sender": "candidate",
+      "content": "What excites me most is working on impactful AI/LLM problems at scale, especially around PyTorch and RAG. For me to consider a move, it would need to offer strong technical challenges, growth, ownership, and alignment with the kind of applied AI work I want to deepen in.",
+      "timestamp": "2026-04-26T17:06:13.934123+00:00"
+    },
+    {
+      "message_id": "MSG-B27DC9AD",
+      "sender": "recruiter",
+      "content": "Cool \u2014 quick technical one. What's the trickiest Python thing you've shipped recently?",
+      "timestamp": "2026-04-26T17:06:22.515875+00:00"
+    },
+    {
+      "message_id": "MSG-138B62F3",
+      "sender": "candidate",
+      "content": "One of the trickiest things I shipped recently was an AI-powered talent scouting agent in Python involving LLM orchestration, candidate ranking, conversational workflows, and context-aware chat logic with persistent state.",
+      "timestamp": "2026-04-26T17:06:49.940799+00:00"
+    },
+    {
+      "message_id": "MSG-40B4E930",
+      "sender": "recruiter",
+      "content": "Got it \u2014 quick logistics one. What's your current notice period?",
+      "timestamp": "2026-04-26T17:06:58.460613+00:00"
+    },
+    {
+      "message_id": "MSG-F30BF955",
+      "sender": "candidate",
+      "content": "2 weeks",
+      "timestamp": "2026-04-26T17:07:21.829485+00:00"
+    },
+    {
+      "message_id": "MSG-26751F19",
+      "sender": "recruiter",
+      "content": "Thanks. And on comp, what range are you targeting for a move?",
+      "timestamp": "2026-04-26T17:07:30.418561+00:00"
+    },
+    {
+      "message_id": "MSG-6CB63E7A",
+      "sender": "candidate",
+      "content": "$170k",
+      "timestamp": "2026-04-26T17:08:15.373764+00:00"
+    },
+    {
+      "message_id": "MSG-580F8422",
+      "sender": "recruiter",
+      "content": "Makes sense. This role is remote in Remote (Global) \u2014 would that work for you?",
+      "timestamp": "2026-04-26T17:08:24.085122+00:00"
+    },
+    {
+      "message_id": "MSG-79387B0E",
+      "sender": "candidate",
+      "content": "yeah works",
+      "timestamp": "2026-04-26T17:08:49.398733+00:00"
+    },
+    {
+      "message_id": "MSG-27CC5CF5",
+      "sender": "recruiter",
+      "content": "Last bit \u2014 quick gut check. Overall, where would you put yourself 1\u201310 on fit for this role?",
+      "timestamp": "2026-04-26T17:08:58.175420+00:00"
+    },
+    {
+      "message_id": "MSG-7754F8DC",
+      "sender": "candidate",
+      "content": "8",
+      "timestamp": "2026-04-26T17:09:22.006160+00:00"
+    },
+    {
+      "message_id": "MSG-8B573AEF",
+      "sender": "recruiter",
+      "content": "Got it. And on Python specifically, how would you self-rate yourself 1\u201310?",
+      "timestamp": "2026-04-26T17:09:30.749361+00:00"
+    },
+    {
+      "message_id": "MSG-59B95BAA",
+      "sender": "candidate",
+      "content": "9/10",
+      "timestamp": "2026-04-26T17:10:03.886080+00:00"
+    },
+    {
+      "message_id": "MSG-4ADCC06C",
+      "sender": "recruiter",
+      "content": "Before we wrap up \u2014 do you have any questions about the role, the team, or anything else you'd like me to clarify?",
+      "timestamp": "2026-04-26T17:10:12.437864+00:00"
+    },
+    {
+      "message_id": "MSG-9CFE0CD0",
+      "sender": "candidate",
+      "content": "no questions",
+      "timestamp": "2026-04-26T17:11:01.892528+00:00"
+    },
+    {
+      "message_id": "MSG-C041DD5B",
+      "sender": "recruiter",
+      "content": "Thanks for the great chat, Olivia \u2014 I'll loop in our hiring team and circle back with concrete next steps.",
+      "timestamp": "2026-04-26T17:11:10.347305+00:00"
+    },
+    {
+      "message_id": "MSG-B8E25309",
+      "sender": "candidate",
+      "content": "thank you",
+      "timestamp": "2026-04-26T17:12:54.230659+00:00"
+    },
+    {
+      "message_id": "MSG-78BC006D",
+      "sender": "recruiter",
+      "content": "Thanks for the great chat, Olivia \u2014 I'll loop in our hiring team and circle back with concrete next steps.",
+      "timestamp": "2026-04-26T17:13:02.542223+00:00"
+    }
+  ],
+  "interest_status": "GREEN",
+  "classification_reason": "Signal-based score 78.7/100. self-rating 9/10; 1 positive, 0 negative, 1 hedge signals",
+  "chat_status": "open",
+  "closed_by": null,
+  "closure_reason": null,
+  "closed_at": null,
+  "state": {
+    "phase": "candidate_qa",
+    "phase_history": [],
+    "clarify_count": {
+      "opening": 0,
+      "motivation": 0,
+      "tech_fit": 0,
+      "logistics": 0,
+      "self_rating": 0,
+      "candidate_qa": 0,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": null,
+      "tech_fit_summary": null,
+      "notice_period": null,
+      "compensation": null,
+      "relocation": null,
+      "interest_rating": null,
+      "skill_ratings": [],
+      "confidence_signals": [],
+      "concerns": [],
+      "candidate_questions": [],
+      "negative_signals": [],
+      "positive_signals": [],
+      "recruiter_notes": ""
+    },
+    "explicit_decline": false,
+    "qa_done": true,
+    "questions_asked": [],
+    "jd_questions_answered": 0
+  },
+  "interest_score": 78.67,
+  "interest_source": "rule-based"
+}

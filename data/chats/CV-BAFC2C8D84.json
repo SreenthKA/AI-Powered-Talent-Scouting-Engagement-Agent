@@ -1,0 +1,137 @@
+{
+  "conversation_id": "CV-BAFC2C8D84",
+  "candidate_id": "C1133",
+  "jd_id": "JD-34A41B8A",
+  "created_at": "2026-04-26T17:41:25.089392+00:00",
+  "updated_at": "2026-04-26T17:44:06.531240+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-E8819C67",
+      "sender": "recruiter",
+      "content": "Hi Olivia, I saw you're a Senior ML Engineer at Dunzo with experience in Python and PyTorch \u2014 excited to chat about the Senior ML Engineer role. What's your current notice period?",
+      "timestamp": "2026-04-26T17:41:26.544565+00:00"
+    },
+    {
+      "message_id": "MSG-DB7E3A63",
+      "sender": "candidate",
+      "content": "2 weeks",
+      "timestamp": "2026-04-26T17:41:52.643309+00:00"
+    },
+    {
+      "message_id": "MSG-92B5F86A",
+      "sender": "recruiter",
+      "content": "2 weeks notice \u2014 that's quick, nice. And on comp, what range are you targeting?",
+      "timestamp": "2026-04-26T17:41:53.603839+00:00"
+    },
+    {
+      "message_id": "MSG-5AC5ABD8",
+      "sender": "candidate",
+      "content": "$160k",
+      "timestamp": "2026-04-26T17:42:08.510521+00:00"
+    },
+    {
+      "message_id": "MSG-96090064",
+      "sender": "recruiter",
+      "content": "Got it, $160k is a good target. Cool \ud83d\udc4d last bit \u2014 would hybrid or fully remote work in your current location be a good fit for you?",
+      "timestamp": "2026-04-26T17:42:09.917769+00:00"
+    },
+    {
+      "message_id": "MSG-425C92F7",
+      "sender": "candidate",
+      "content": "hybrid",
+      "timestamp": "2026-04-26T17:42:17.309328+00:00"
+    },
+    {
+      "message_id": "MSG-299883A6",
+      "sender": "recruiter",
+      "content": "This role is hybrid \u2014 would that work for you?",
+      "timestamp": "2026-04-26T17:42:18.284495+00:00"
+    },
+    {
+      "message_id": "MSG-9A4A2B8A",
+      "sender": "candidate",
+      "content": "yes",
+      "timestamp": "2026-04-26T17:42:30.336232+00:00"
+    },
+    {
+      "message_id": "MSG-88E94A7F",
+      "sender": "recruiter",
+      "content": "Thanks. And on comp, what range are you targeting for a move?",
+      "timestamp": "2026-04-26T17:42:38.824460+00:00"
+    },
+    {
+      "message_id": "MSG-A7F555B6",
+      "sender": "candidate",
+      "content": "$160k",
+      "timestamp": "2026-04-26T17:43:23.450786+00:00"
+    },
+    {
+      "message_id": "MSG-CDEBA5B3",
+      "sender": "recruiter",
+      "content": "Makes sense. This role is remote in Remote (Global) \u2014 would that work for you?",
+      "timestamp": "2026-04-26T17:43:32.225817+00:00"
+    },
+    {
+      "message_id": "MSG-539136E8",
+      "sender": "candidate",
+      "content": "yes",
+      "timestamp": "2026-04-26T17:43:49.386160+00:00"
+    },
+    {
+      "message_id": "MSG-274938C3",
+      "sender": "recruiter",
+      "content": "Last bit \u2014 quick gut check. Overall, where would you put yourself 1\u201310 on fit for this role?",
+      "timestamp": "2026-04-26T17:43:57.920296+00:00"
+    }
+  ],
+  "interest_status": "GREEN",
+  "classification_reason": "Signal-based score 79.0/100. 1 positive, 0 negative, 0 hedge signals Structured positives: compensation within band",
+  "chat_status": "closed",
+  "closed_by": "candidate",
+  "closure_reason": "Candidate clicked 'End Chat'.",
+  "closed_at": "2026-04-26T17:44:03.256115+00:00",
+  "state": {
+    "phase": "self_rating",
+    "phase_history": [
+      "opening"
+    ],
+    "clarify_count": {
+      "opening": 3,
+      "motivation": 1,
+      "tech_fit": 0,
+      "logistics": 0,
+      "self_rating": 0,
+      "candidate_qa": 0,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": null,
+      "tech_fit_summary": null,
+      "notice_period": "2 weeks",
+      "compensation": "$160k",
+      "relocation": null,
+      "interest_rating": null,
+      "skill_ratings": [],
+      "confidence_signals": [],
+      "concerns": [],
+      "candidate_questions": [],
+      "negative_signals": [],
+      "positive_signals": [
+        "2 weeks notice period",
+        "7 years of experience"
+      ],
+      "recruiter_notes": "Olivia has 7 years of experience, 2 weeks notice period, and is targeting $160k compensation"
+    },
+    "explicit_decline": false,
+    "qa_done": false,
+    "questions_asked": [
+      "what's your current notice period?",
+      "what's your expected compensation for this role?",
+      "Would hybrid or fully remote work in your current location be a good fit for you?",
+      "this role is hybrid \u2014 would that work for you?"
+    ],
+    "jd_questions_answered": 0
+  },
+  "interest_score": 79.0,
+  "interest_source": "rule-based"
+}

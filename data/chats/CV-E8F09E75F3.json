@@ -1,0 +1,122 @@
+{
+  "conversation_id": "CV-E8F09E75F3",
+  "candidate_id": "C1123",
+  "jd_id": "JD-320B5A44",
+  "created_at": "2026-04-26T09:10:46.369201+00:00",
+  "updated_at": "2026-04-26T09:13:28.654798+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-640886EE",
+      "sender": "recruiter",
+      "content": "Hi Jin, I saw you're a Senior ML Engineer at JPMorgan with 7 years of experience in Python and PyTorch. Are you up for a quick chat about our Senior AI Engineer role?",
+      "timestamp": "2026-04-26T09:10:47.285925+00:00"
+    },
+    {
+      "message_id": "MSG-6C799F13",
+      "sender": "candidate",
+      "content": "yes I am interested",
+      "timestamp": "2026-04-26T09:11:10.819665+00:00"
+    },
+    {
+      "message_id": "MSG-DA7FF4EB",
+      "sender": "recruiter",
+      "content": "Thanks \u2014 that's great to hear. What are you looking for next in your career that this Senior AI Engineer role might offer?",
+      "timestamp": "2026-04-26T09:11:11.645155+00:00"
+    },
+    {
+      "message_id": "MSG-5363EEB5",
+      "sender": "candidate",
+      "content": "what is the remunaration",
+      "timestamp": "2026-04-26T09:11:34.118108+00:00"
+    },
+    {
+      "message_id": "MSG-71E5C6F1",
+      "sender": "recruiter",
+      "content": "Remuneration is a key aspect. To give you a better idea, the role's comp band is $130,000\u2013$170,000. What specifically are you looking for in your next role, Jin?",
+      "timestamp": "2026-04-26T09:11:35.077489+00:00"
+    },
+    {
+      "message_id": "MSG-4F94F6A1",
+      "sender": "candidate",
+      "content": "what will be my role",
+      "timestamp": "2026-04-26T09:11:52.065495+00:00"
+    },
+    {
+      "message_id": "MSG-554E0FFA",
+      "sender": "recruiter",
+      "content": "Got it \ud83d\udc4d, you want to know more about the role. It's a Senior AI Engineer position focusing on Applied LLM Platform. What aspects of this role or your career goals are you hoping to explore or achieve next?",
+      "timestamp": "2026-04-26T09:11:53.121101+00:00"
+    },
+    {
+      "message_id": "MSG-4BEB4A3F",
+      "sender": "candidate",
+      "content": "good exposure and advanced tech",
+      "timestamp": "2026-04-26T09:12:25.683222+00:00"
+    },
+    {
+      "message_id": "MSG-8F79DFAA",
+      "sender": "recruiter",
+      "content": "Good exposure and advanced tech are key. How do you think this role's focus on Applied LLM Platform could give you that?",
+      "timestamp": "2026-04-26T09:12:26.691974+00:00"
+    },
+    {
+      "message_id": "MSG-383A1DA1",
+      "sender": "candidate",
+      "content": "next qn",
+      "timestamp": "2026-04-26T09:12:52.183767+00:00"
+    },
+    {
+      "message_id": "MSG-4E9956E0",
+      "sender": "recruiter",
+      "content": "You mentioned 'next qn' \u2014 could you please elaborate on what's on your mind about the Senior AI Engineer role?",
+      "timestamp": "2026-04-26T09:12:53.138329+00:00"
+    }
+  ],
+  "interest_status": "PENDING",
+  "classification_reason": "Candidate shows initial interest but has concerns about remuneration and role responsibilities",
+  "chat_status": "closed",
+  "closed_by": "candidate",
+  "closure_reason": "Candidate clicked 'End Chat'.",
+  "closed_at": "2026-04-26T09:13:28.654798+00:00",
+  "state": {
+    "phase": "logistics",
+    "phase_history": [
+      "opening",
+      "motivation"
+    ],
+    "clarify_count": {
+      "opening": 3,
+      "motivation": 3,
+      "logistics": 0,
+      "interest_rating": 0,
+      "candidate_qa": 0,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": "good exposure and advanced tech",
+      "notice_period": null,
+      "compensation": null,
+      "relocation": null,
+      "interest_rating": null,
+      "concerns": [
+        "remuneration",
+        "role responsibilities"
+      ],
+      "candidate_questions": [
+        "what is the remuneration",
+        "what will be my role",
+        "next qn"
+      ],
+      "negative_signals": [],
+      "positive_signals": [
+        "interested in the role",
+        "interested",
+        "good exposure and advanced tech"
+      ]
+    },
+    "explicit_decline": false,
+    "qa_done": false
+  },
+  "interest_score": 50.0,
+  "interest_source": "llm"
+}

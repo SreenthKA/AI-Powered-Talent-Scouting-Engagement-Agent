@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}Deccan AI Experts{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script>
+    // Apply persisted theme BEFORE first paint to avoid flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('dae-theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="aurora"></div>
+  <nav class="nav">
+    <a href="{{ url_for('index') }}" class="brand-link">
+      <span class="brand-mark">◆</span>
+      <span class="brand">Deccan AI Experts</span>
+      <span class="tag">talent intelligence</span>
+    </a>
+    <div class="spacer"></div>
+    {% if llm_info %}
+      {% if llm_info.available == 'yes' %}
+        <span class="llm-pill" title="Live LLM provider">⚡ {{ llm_info.provider }} · {{ llm_info.model }}</span>
+      {% else %}
+        <span class="llm-pill off" title="No API key set — running offline rule-based fallback">⚙ offline · rule-based</span>
+      {% endif %}
+    {% endif %}
+    <button id="theme-toggle" class="theme-toggle" type="button"
+            aria-label="Toggle light / dark theme" title="Toggle theme">
+      <span class="theme-icon sun">☀</span>
+      <span class="theme-icon moon">☾</span>
+      <span class="theme-thumb"></span>
+    </button>
+    {% if current_user %}
+      <span class="user">{{ current_user }}
+        <span class="badge {% if current_role == 'admin' %}purple{% else %}blue{% endif %}"><span class="dot"></span>{{ current_role }}</span>
+      </span>
+      <form method="post" action="{{ url_for('logout') }}" style="display:inline">
+        <button class="btn ghost">Logout</button>
+      </form>
+    {% else %}
+      <a href="{{ url_for('index') }}" class="btn ghost">Home</a>
+    {% endif %}
+  </nav>
+  <div class="container">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for category, msg in messages %}
+        <div class="flash {{ category }}">{{ msg }}</div>
+      {% endfor %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </div>
+  <script>
+    // Card reveal-on-scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.animation = 'cardFadeIn .55s cubic-bezier(.21,.61,.35,1) both';
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.card').forEach((c, i) => {
+      c.style.animationDelay = (i * 60) + 'ms';
+      io.observe(c);
+    });
+
+    // Parallax drift on glass panels
+    const glassPanels = document.querySelectorAll('.parallax');
+    document.addEventListener('mousemove', (e) => {
+      const x = (e.clientX / window.innerWidth - 0.5) * 6;
+      const y = (e.clientY / window.innerHeight - 0.5) * 6;
+      glassPanels.forEach(p => { p.style.transform = `translate(${x}px, ${y}px)`; });
+    });
+
+    // Theme toggle — persists to localStorage, instant swap
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('theme-toggle');
+      function syncBtn() {
+        const t = root.getAttribute('data-theme') || 'dark';
+        btn.classList.toggle('is-light', t === 'light');
+        btn.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
+      }
+      syncBtn();
+      btn.addEventListener('click', () => {
+        const cur = root.getAttribute('data-theme') || 'dark';
+        const next = cur === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('dae-theme', next); } catch (e) {}
+        syncBtn();
+      });
+    })();
+  </script>
+</body>
+</html>

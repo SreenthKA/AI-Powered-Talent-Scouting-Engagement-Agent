@@ -1,0 +1,148 @@
+{
+  "conversation_id": "CV-287EED7D17",
+  "candidate_id": "C1120",
+  "jd_id": "JD-9D7BF632",
+  "created_at": "2026-04-26T16:40:25.488259+00:00",
+  "updated_at": "2026-04-26T16:51:56.455013+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-6DA57A4B",
+      "sender": "recruiter",
+      "content": "Hi Wei, I'm reaching out about a Senior Backend Engineer \u2014 Payments Platform role we're hiring for in Bangalore (Hybrid). Saw your work at TCS \u2014 impressive. Would you be open to a quick chat about it?",
+      "timestamp": "2026-04-26T16:40:34.529326+00:00"
+    },
+    {
+      "message_id": "MSG-C9D9AB51",
+      "sender": "candidate",
+      "content": "yes sure",
+      "timestamp": "2026-04-26T16:40:46.767656+00:00"
+    },
+    {
+      "message_id": "MSG-2DD5F112",
+      "sender": "recruiter",
+      "content": "The role focuses on Python, FastAPI, REST APIs, Microservices. It's a Senior position (hybrid). What excites you about a move right now \u2014 or what would need to be true for you to consider it?",
+      "timestamp": "2026-04-26T16:40:55.624672+00:00"
+    },
+    {
+      "message_id": "MSG-51BA7D16",
+      "sender": "candidate",
+      "content": "i like to explaore more advanced tech as a backend engineer",
+      "timestamp": "2026-04-26T16:42:12.593223+00:00"
+    },
+    {
+      "message_id": "MSG-BE26BBBE",
+      "sender": "recruiter",
+      "content": "Cool \u2014 quick technical one. Of Python and FastAPI, where would you say you're strongest, and what's the trickiest thing you've shipped with it recently?",
+      "timestamp": "2026-04-26T16:42:21.266390+00:00"
+    },
+    {
+      "message_id": "MSG-0AA63978",
+      "sender": "candidate",
+      "content": "I\u2019m strongest in Python, especially backend/API development with FastAPI; one of the trickier things I recently shipped was an AI-powered multi-agent talent scouting platform with LLM integration, ranking logic, authentication, and real-time conversational workflows.",
+      "timestamp": "2026-04-26T16:43:49.928866+00:00"
+    },
+    {
+      "message_id": "MSG-36D4A33B",
+      "sender": "recruiter",
+      "content": "The band is approximately $120,000-$160,000. If this moved forward, how soon could you realistically start interviewing, and what's your current notice period?",
+      "timestamp": "2026-04-26T16:43:58.529972+00:00"
+    },
+    {
+      "message_id": "MSG-42B50C43",
+      "sender": "candidate",
+      "content": "That compensation band works for me. I can begin interviewing immediately, and my current notice period is 30 days.",
+      "timestamp": "2026-04-26T16:44:50.794353+00:00"
+    },
+    {
+      "message_id": "MSG-0A20B7D5",
+      "sender": "recruiter",
+      "content": "Last bit \u2014 quick gut check. Overall, where would you put yourself 1-10 on fit for this role? And on Python, FastAPI, REST APIs specifically, how would you self-rate (1-10 each)?",
+      "timestamp": "2026-04-26T16:44:59.624866+00:00"
+    },
+    {
+      "message_id": "MSG-5DEB613C",
+      "sender": "candidate",
+      "content": "Overall fit I\u2019d rate 8.5/10, Python 9/10, FastAPI 8/10, and REST APIs 9/10.",
+      "timestamp": "2026-04-26T16:45:45.967964+00:00"
+    },
+    {
+      "message_id": "MSG-FA665508",
+      "sender": "recruiter",
+      "content": "Before we wrap up \u2014 do you have any questions about the role, the team, or anything else you'd like me to clarify?",
+      "timestamp": "2026-04-26T16:45:54.980459+00:00"
+    },
+    {
+      "message_id": "MSG-5614400D",
+      "sender": "candidate",
+      "content": "what is the location of the job again?",
+      "timestamp": "2026-04-26T16:46:28.892909+00:00"
+    },
+    {
+      "message_id": "MSG-323EFCE2",
+      "sender": "recruiter",
+      "content": "Thanks for the great chat, Wei \u2014 I'll loop in our hiring team and circle back with concrete next steps.",
+      "timestamp": "2026-04-26T16:46:37.591380+00:00"
+    },
+    {
+      "message_id": "MSG-843A5D41",
+      "sender": "candidate",
+      "content": "bye",
+      "timestamp": "2026-04-26T16:51:22.558958+00:00"
+    },
+    {
+      "message_id": "MSG-32A056E3",
+      "sender": "recruiter",
+      "content": "Thanks for the great chat, Wei \u2014 I'll loop in our hiring team and circle back with concrete next steps.",
+      "timestamp": "2026-04-26T16:51:31.644959+00:00"
+    },
+    {
+      "message_id": "MSG-F5B99AE7",
+      "sender": "candidate",
+      "content": "end chat",
+      "timestamp": "2026-04-26T16:51:38.319277+00:00"
+    },
+    {
+      "message_id": "MSG-7224B658",
+      "sender": "recruiter",
+      "content": "Thanks for the great chat, Wei \u2014 I'll loop in our hiring team and circle back with concrete next steps.",
+      "timestamp": "2026-04-26T16:51:47.472331+00:00"
+    }
+  ],
+  "interest_status": "GREEN",
+  "classification_reason": "Signal-based score 60.0/100. self-rating 5/10; 1 positive, 0 negative, 0 hedge signals",
+  "chat_status": "open",
+  "closed_by": null,
+  "closure_reason": null,
+  "closed_at": null,
+  "state": {
+    "phase": "candidate_qa",
+    "phase_history": [],
+    "clarify_count": {
+      "opening": 0,
+      "motivation": 0,
+      "tech_fit": 0,
+      "logistics": 0,
+      "self_rating": 0,
+      "candidate_qa": 0,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": null,
+      "tech_fit_summary": null,
+      "notice_period": null,
+      "compensation": null,
+      "relocation": null,
+      "interest_rating": null,
+      "skill_ratings": [],
+      "confidence_signals": [],
+      "concerns": [],
+      "candidate_questions": [],
+      "negative_signals": [],
+      "positive_signals": []
+    },
+    "explicit_decline": false,
+    "qa_done": true
+  },
+  "interest_score": 60.0,
+  "interest_source": "rule-based"
+}

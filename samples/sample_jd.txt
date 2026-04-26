@@ -1,0 +1,28 @@
+Senior Backend Engineer — Payments Platform
+
+Location: Bangalore (Hybrid)
+
+About the role
+We are building the next generation of our payments platform at scale,
+processing millions of transactions daily. We are looking for a Senior
+Backend Engineer with 5+ years of experience to own critical services
+end-to-end.
+
+What you will do
+- Design, build, and operate high-throughput services in Python
+- Own service reliability, SLOs, and on-call rotations
+- Collaborate with PMs and product engineers to ship roadmap features
+
+Required qualifications
+- 5+ years of professional software engineering experience
+- Strong Python and FastAPI experience
+- PostgreSQL, Redis, Kafka
+- AWS and Docker in production
+- Solid understanding of REST APIs and Microservices
+
+Nice to have
+- Kubernetes, Terraform
+- gRPC, GraphQL
+- Experience in fintech or payments
+
+Compensation: $120k-$160k

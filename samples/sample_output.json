@@ -1,0 +1,690 @@
+{
+  "parsed_jd": {
+    "title": "Senior Backend Engineer \u2014 Payments Platform",
+    "role_family": "Backend Engineer",
+    "seniority": "Senior",
+    "min_years": 5,
+    "max_years": null,
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "REST APIs",
+      "Microservices",
+      "Kafka",
+      "PostgreSQL",
+      "Redis",
+      "AWS",
+      "Docker"
+    ],
+    "nice_to_have_skills": [
+      "GraphQL",
+      "gRPC",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "location": "Bangalore (Hybrid)",
+    "work_mode": "hybrid",
+    "salary_min_usd": 120000,
+    "salary_max_usd": 160000
+  },
+  "pool_size": 200,
+  "engaged_count": 10,
+  "shortlist": [
+    {
+      "rank": 1,
+      "final_score": 75.45,
+      "match_score": 70.41,
+      "interest_score": 83.0,
+      "candidate": {
+        "id": "C1017",
+        "name": "Lucia Davis",
+        "title": "Staff Backend Engineer",
+        "current_company": "Databricks",
+        "location": "Amsterdam, Netherlands",
+        "years_experience": 6,
+        "seniority": "Senior",
+        "skills": [
+          "Python",
+          "REST APIs",
+          "PostgreSQL",
+          "Docker",
+          "Git",
+          "GraphQL",
+          "Kubernetes",
+          "AWS",
+          "Kafka",
+          "RabbitMQ",
+          "Go"
+        ],
+        "expected_salary_usd": 102000,
+        "availability_weeks": 6
+      },
+      "why_matched": {
+        "matched_required": [
+          "Python",
+          "REST APIs",
+          "Kafka",
+          "PostgreSQL",
+          "AWS",
+          "Docker"
+        ],
+        "missing_required": [
+          "FastAPI",
+          "Microservices",
+          "Redis"
+        ],
+        "matched_nice_to_have": [
+          "GraphQL",
+          "Kubernetes"
+        ],
+        "breakdown": [
+          {
+            "component": "Required skills",
+            "points": 26.67,
+            "reasoning": "6/9 matched [Python, REST APIs, Kafka, PostgreSQL, AWS, Docker]; missing [FastAPI, Microservices, Redis]"
+          },
+          {
+            "component": "Nice-to-have skills",
+            "points": 5.0,
+            "reasoning": "2/4 matched"
+          },
+          {
+            "component": "Role/title semantic fit",
+            "points": 9.75,
+            "reasoning": "TF-IDF cosine=0.65 between JD and candidate profile"
+          },
+          {
+            "component": "Experience",
+            "points": 15.0,
+            "reasoning": "6y experience meets 5y+ minimum"
+          },
+          {
+            "component": "Seniority",
+            "points": 10.0,
+            "reasoning": "Both are Senior"
+          },
+          {
+            "component": "Location / work-mode",
+            "points": 4.0,
+            "reasoning": "Different locations: JD=Bangalore (Hybrid), candidate=Amsterdam, Netherlands"
+          }
+        ]
+      },
+      "interest_assessment": {
+        "score": 83.0,
+        "self_rating_out_of_10": 8,
+        "positive_signals": [
+          "happy to chat",
+          "i'm in",
+          "send me"
+        ],
+        "negative_signals": [],
+        "hedge_signals": [],
+        "reasoning": "self-rating 8/10; 3 positive, 0 negative, 0 hedge signals"
+      },
+      "conversation": {
+        "candidate_id": "C1017",
+        "candidate_name": "Lucia Davis",
+        "persona": "actively_looking",
+        "transcript": [
+          {
+            "speaker": "recruiter",
+            "message": "Hi Lucia, I'm reaching out about a Senior Backend Engineer \u2014 Payments Platform role we're hiring for in Bangalore (Hybrid). Saw your work at Databricks \u2014 impressive. Would you be open to a quick chat about it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Hey, thanks for reaching out. Happy to chat, the timing is good."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The role focuses on Python, FastAPI, REST APIs, Microservices. It's a Senior position (hybrid). What excites you about a move right now \u2014 or what would need to be true for you to consider it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Honestly, impact and growth. If the team ships fast and the problems are hard, I'm in. Python, FastAPI, REST APIs is exactly what I want to work on."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The band is approximately $120,000-$160,000. If this moved forward, how soon could you realistically start interviewing, and what's your current notice period?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "I can start interviewing this week. Notice period is 30 days but I might be able to negotiate that down."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "Great \u2014 last question: on a scale of 1-10, how interested are you in exploring this further, and is there anything specific you'd want to learn more about before a first call?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Strong 8 \u2014 send me the JD and any info on the team, and let's set up that first call."
+          }
+        ]
+      },
+      "ranking_explanation": "Final = 0.6\u00d770.4 (match) + 0.4\u00d783.0 (interest) = 75.45"
+    },
+    {
+      "rank": 2,
+      "final_score": 69.71,
+      "match_score": 60.19,
+      "interest_score": 84.0,
+      "candidate": {
+        "id": "C1054",
+        "name": "Carlos Lopez",
+        "title": "Senior Backend Engineer",
+        "current_company": "Uber",
+        "location": "Sydney, Australia",
+        "years_experience": 3,
+        "seniority": "Mid",
+        "skills": [
+          "Python",
+          "REST APIs",
+          "PostgreSQL",
+          "Docker",
+          "Git",
+          "gRPC",
+          "Microservices",
+          "Django",
+          "Kafka",
+          "Redis"
+        ],
+        "expected_salary_usd": 66000,
+        "availability_weeks": 4
+      },
+      "why_matched": {
+        "matched_required": [
+          "Python",
+          "REST APIs",
+          "Microservices",
+          "Kafka",
+          "PostgreSQL",
+          "Redis",
+          "Docker"
+        ],
+        "missing_required": [
+          "FastAPI",
+          "AWS"
+        ],
+        "matched_nice_to_have": [
+          "gRPC"
+        ],
+        "breakdown": [
+          {
+            "component": "Required skills",
+            "points": 31.11,
+            "reasoning": "7/9 matched [Python, REST APIs, Microservices, Kafka, PostgreSQL, Redis, Docker]; missing [FastAPI, AWS]"
+          },
+          {
+            "component": "Nice-to-have skills",
+            "points": 2.5,
+            "reasoning": "1/4 matched"
+          },
+          {
+            "component": "Role/title semantic fit",
+            "points": 11.58,
+            "reasoning": "TF-IDF cosine=0.77 between JD and candidate profile"
+          },
+          {
+            "component": "Experience",
+            "points": 5.0,
+            "reasoning": "3y experience \u2014 2y short of 5y minimum"
+          },
+          {
+            "component": "Seniority",
+            "points": 6.0,
+            "reasoning": "Candidate is Mid, JD asks Senior (diff=1)"
+          },
+          {
+            "component": "Location / work-mode",
+            "points": 4.0,
+            "reasoning": "Different locations: JD=Bangalore (Hybrid), candidate=Sydney, Australia"
+          }
+        ]
+      },
+      "interest_assessment": {
+        "score": 84.0,
+        "self_rating_out_of_10": 8,
+        "positive_signals": [
+          "excited",
+          "happy to chat",
+          "i'd move",
+          "send me"
+        ],
+        "negative_signals": [],
+        "hedge_signals": [],
+        "reasoning": "self-rating 8/10; 4 positive, 0 negative, 0 hedge signals"
+      },
+      "conversation": {
+        "candidate_id": "C1054",
+        "candidate_name": "Carlos Lopez",
+        "persona": "actively_looking",
+        "transcript": [
+          {
+            "speaker": "recruiter",
+            "message": "Hi Carlos, I'm reaching out about a Senior Backend Engineer \u2014 Payments Platform role we're hiring for in Bangalore (Hybrid). Saw your work at Uber \u2014 impressive. Would you be open to a quick chat about it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Hey, thanks for reaching out. Happy to chat, the timing is good."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The role focuses on Python, FastAPI, REST APIs, Microservices. It's a Senior position (hybrid). What excites you about a move right now \u2014 or what would need to be true for you to consider it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "I'm most excited by scale, ownership, and modern tooling. The Python, FastAPI, REST APIs stack is right in my wheelhouse. I'd move for the right challenge and team."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The band is approximately $120,000-$160,000. If this moved forward, how soon could you realistically start interviewing, and what's your current notice period?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Pretty much immediately on interviews. I'm on a 2-month notice but open to buyout conversations."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "Great \u2014 last question: on a scale of 1-10, how interested are you in exploring this further, and is there anything specific you'd want to learn more about before a first call?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Strong 8 \u2014 send me the JD and any info on the team, and let's set up that first call."
+          }
+        ]
+      },
+      "ranking_explanation": "Final = 0.6\u00d760.2 (match) + 0.4\u00d784.0 (interest) = 69.71"
+    },
+    {
+      "rank": 3,
+      "final_score": 68.52,
+      "match_score": 78.87,
+      "interest_score": 53.0,
+      "candidate": {
+        "id": "C1120",
+        "name": "Wei Rao",
+        "title": "Senior Backend Engineer",
+        "current_company": "TCS",
+        "location": "Amsterdam, Netherlands",
+        "years_experience": 6,
+        "seniority": "Senior",
+        "skills": [
+          "Python",
+          "REST APIs",
+          "PostgreSQL",
+          "Docker",
+          "Git",
+          "Kafka",
+          "Django",
+          "Microservices",
+          "Redis",
+          "AWS",
+          "Kubernetes"
+        ],
+        "expected_salary_usd": 102000,
+        "availability_weeks": 2
+      },
+      "why_matched": {
+        "matched_required": [
+          "Python",
+          "REST APIs",
+          "Microservices",
+          "Kafka",
+          "PostgreSQL",
+          "Redis",
+          "AWS",
+          "Docker"
+        ],
+        "missing_required": [
+          "FastAPI"
+        ],
+        "matched_nice_to_have": [
+          "Kubernetes"
+        ],
+        "breakdown": [
+          {
+            "component": "Required skills",
+            "points": 35.56,
+            "reasoning": "8/9 matched [Python, REST APIs, Microservices, Kafka, PostgreSQL, Redis, AWS, Docker]; missing [FastAPI]"
+          },
+          {
+            "component": "Nice-to-have skills",
+            "points": 2.5,
+            "reasoning": "1/4 matched"
+          },
+          {
+            "component": "Role/title semantic fit",
+            "points": 11.81,
+            "reasoning": "TF-IDF cosine=0.79 between JD and candidate profile"
+          },
+          {
+            "component": "Experience",
+            "points": 15.0,
+            "reasoning": "6y experience meets 5y+ minimum"
+          },
+          {
+            "component": "Seniority",
+            "points": 10.0,
+            "reasoning": "Both are Senior"
+          },
+          {
+            "component": "Location / work-mode",
+            "points": 4.0,
+            "reasoning": "Different locations: JD=Bangalore (Hybrid), candidate=Amsterdam, Netherlands"
+          }
+        ]
+      },
+      "interest_assessment": {
+        "score": 53.0,
+        "self_rating_out_of_10": 6,
+        "positive_signals": [],
+        "negative_signals": [],
+        "hedge_signals": [
+          "would need"
+        ],
+        "reasoning": "self-rating 6/10; 0 positive, 0 negative, 1 hedge signals"
+      },
+      "conversation": {
+        "candidate_id": "C1120",
+        "candidate_name": "Wei Rao",
+        "persona": "open_to_opportunities",
+        "transcript": [
+          {
+            "speaker": "recruiter",
+            "message": "Hi Wei, I'm reaching out about a Senior Backend Engineer \u2014 Payments Platform role we're hiring for in Bangalore (Hybrid). Saw your work at TCS \u2014 impressive. Would you be open to a quick chat about it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Hi \u2014 thanks for reaching out. I'm not actively looking, but I'm open to hearing about interesting roles."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The role focuses on Python, FastAPI, REST APIs, Microservices. It's a Senior position (hybrid). What excites you about a move right now \u2014 or what would need to be true for you to consider it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "It would need to be a clear improvement on growth or scope. I'd want to know more about how Backend Engineer fits into the roadmap."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The band is approximately $120,000-$160,000. If this moved forward, how soon could you realistically start interviewing, and what's your current notice period?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "I could interview in a couple of weeks \u2014 happy to do an intro call sooner. Notice is 2 months."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "Great \u2014 last question: on a scale of 1-10, how interested are you in exploring this further, and is there anything specific you'd want to learn more about before a first call?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Around a 6. Share the JD details and I'll take a serious look."
+          }
+        ]
+      },
+      "ranking_explanation": "Final = 0.6\u00d778.9 (match) + 0.4\u00d753.0 (interest) = 68.52"
+    },
+    {
+      "rank": 4,
+      "final_score": 66.51,
+      "match_score": 70.41,
+      "interest_score": 60.67,
+      "candidate": {
+        "id": "C1162",
+        "name": "Sophia Lee",
+        "title": "Staff Backend Engineer",
+        "current_company": "Byju's",
+        "location": "Austin, USA",
+        "years_experience": 6,
+        "seniority": "Senior",
+        "skills": [
+          "Python",
+          "REST APIs",
+          "PostgreSQL",
+          "Docker",
+          "Git",
+          "FastAPI",
+          "Django",
+          "gRPC",
+          "AWS",
+          "GraphQL"
+        ],
+        "expected_salary_usd": 224400,
+        "availability_weeks": 12
+      },
+      "why_matched": {
+        "matched_required": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker"
+        ],
+        "missing_required": [
+          "Microservices",
+          "Kafka",
+          "Redis"
+        ],
+        "matched_nice_to_have": [
+          "GraphQL",
+          "gRPC"
+        ],
+        "breakdown": [
+          {
+            "component": "Required skills",
+            "points": 26.67,
+            "reasoning": "6/9 matched [Python, FastAPI, REST APIs, PostgreSQL, AWS, Docker]; missing [Microservices, Kafka, Redis]"
+          },
+          {
+            "component": "Nice-to-have skills",
+            "points": 5.0,
+            "reasoning": "2/4 matched"
+          },
+          {
+            "component": "Role/title semantic fit",
+            "points": 9.75,
+            "reasoning": "TF-IDF cosine=0.65 between JD and candidate profile"
+          },
+          {
+            "component": "Experience",
+            "points": 15.0,
+            "reasoning": "6y experience meets 5y+ minimum"
+          },
+          {
+            "component": "Seniority",
+            "points": 10.0,
+            "reasoning": "Both are Senior"
+          },
+          {
+            "component": "Location / work-mode",
+            "points": 4.0,
+            "reasoning": "Different locations: JD=Bangalore (Hybrid), candidate=Austin, USA"
+          }
+        ]
+      },
+      "interest_assessment": {
+        "score": 60.67,
+        "self_rating_out_of_10": 6,
+        "positive_signals": [
+          "let's do"
+        ],
+        "negative_signals": [],
+        "hedge_signals": [
+          "would need"
+        ],
+        "reasoning": "self-rating 6/10; 1 positive, 0 negative, 1 hedge signals"
+      },
+      "conversation": {
+        "candidate_id": "C1162",
+        "candidate_name": "Sophia Lee",
+        "persona": "open_to_opportunities",
+        "transcript": [
+          {
+            "speaker": "recruiter",
+            "message": "Hi Sophia, I'm reaching out about a Senior Backend Engineer \u2014 Payments Platform role we're hiring for in Bangalore (Hybrid). Saw your work at Byju's \u2014 impressive. Would you be open to a quick chat about it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Hi \u2014 thanks for reaching out. I'm not actively looking, but I'm open to hearing about interesting roles."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The role focuses on Python, FastAPI, REST APIs, Microservices. It's a Senior position (hybrid). What excites you about a move right now \u2014 or what would need to be true for you to consider it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "It would need to be a clear improvement on growth or scope. I'd want to know more about how Backend Engineer fits into the roadmap."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The band is approximately $120,000-$160,000. If this moved forward, how soon could you realistically start interviewing, and what's your current notice period?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Let's do an intro chat first \u2014 I can free up time next week. Notice period is 60 days."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "Great \u2014 last question: on a scale of 1-10, how interested are you in exploring this further, and is there anything specific you'd want to learn more about before a first call?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Around a 6. Share the JD details and I'll take a serious look."
+          }
+        ]
+      },
+      "ranking_explanation": "Final = 0.6\u00d770.4 (match) + 0.4\u00d760.7 (interest) = 66.51"
+    },
+    {
+      "rank": 5,
+      "final_score": 63.24,
+      "match_score": 70.06,
+      "interest_score": 53.0,
+      "candidate": {
+        "id": "C1110",
+        "name": "Carlos Ibrahim",
+        "title": "Backend Developer",
+        "current_company": "Byju's",
+        "location": "Delhi NCR, India",
+        "years_experience": 9,
+        "seniority": "Senior",
+        "skills": [
+          "Python",
+          "REST APIs",
+          "PostgreSQL",
+          "Docker",
+          "Git",
+          "Redis",
+          "gRPC",
+          "Kubernetes",
+          "Kafka"
+        ],
+        "expected_salary_usd": 138000,
+        "availability_weeks": 4
+      },
+      "why_matched": {
+        "matched_required": [
+          "Python",
+          "REST APIs",
+          "Kafka",
+          "PostgreSQL",
+          "Redis",
+          "Docker"
+        ],
+        "missing_required": [
+          "FastAPI",
+          "Microservices",
+          "AWS"
+        ],
+        "matched_nice_to_have": [
+          "gRPC",
+          "Kubernetes"
+        ],
+        "breakdown": [
+          {
+            "component": "Required skills",
+            "points": 26.67,
+            "reasoning": "6/9 matched [Python, REST APIs, Kafka, PostgreSQL, Redis, Docker]; missing [FastAPI, Microservices, AWS]"
+          },
+          {
+            "component": "Nice-to-have skills",
+            "points": 5.0,
+            "reasoning": "2/4 matched"
+          },
+          {
+            "component": "Role/title semantic fit",
+            "points": 9.39,
+            "reasoning": "TF-IDF cosine=0.63 between JD and candidate profile"
+          },
+          {
+            "component": "Experience",
+            "points": 15.0,
+            "reasoning": "9y experience meets 5y+ minimum"
+          },
+          {
+            "component": "Seniority",
+            "points": 10.0,
+            "reasoning": "Both are Senior"
+          },
+          {
+            "component": "Location / work-mode",
+            "points": 4.0,
+            "reasoning": "Different locations: JD=Bangalore (Hybrid), candidate=Delhi NCR, India"
+          }
+        ]
+      },
+      "interest_assessment": {
+        "score": 53.0,
+        "self_rating_out_of_10": 6,
+        "positive_signals": [],
+        "negative_signals": [],
+        "hedge_signals": [
+          "would need"
+        ],
+        "reasoning": "self-rating 6/10; 0 positive, 0 negative, 1 hedge signals"
+      },
+      "conversation": {
+        "candidate_id": "C1110",
+        "candidate_name": "Carlos Ibrahim",
+        "persona": "open_to_opportunities",
+        "transcript": [
+          {
+            "speaker": "recruiter",
+            "message": "Hi Carlos, I'm reaching out about a Senior Backend Engineer \u2014 Payments Platform role we're hiring for in Bangalore (Hybrid). Saw your work at Byju's \u2014 impressive. Would you be open to a quick chat about it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Hi \u2014 thanks for reaching out. I'm not actively looking, but I'm open to hearing about interesting roles."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The role focuses on Python, FastAPI, REST APIs, Microservices. It's a Senior position (hybrid). What excites you about a move right now \u2014 or what would need to be true for you to consider it?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "It would need to be a clear improvement on growth or scope. I'd want to know more about how Backend Engineer fits into the roadmap."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "The band is approximately $120,000-$160,000. If this moved forward, how soon could you realistically start interviewing, and what's your current notice period?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "I could interview in a couple of weeks \u2014 happy to do an intro call sooner. Notice is 2 months."
+          },
+          {
+            "speaker": "recruiter",
+            "message": "Great \u2014 last question: on a scale of 1-10, how interested are you in exploring this further, and is there anything specific you'd want to learn more about before a first call?"
+          },
+          {
+            "speaker": "candidate",
+            "message": "Around a 6. Share the JD details and I'll take a serious look."
+          }
+        ]
+      },
+      "ranking_explanation": "Final = 0.6\u00d770.1 (match) + 0.4\u00d753.0 (interest) = 63.24"
+    }
+  ]
+}

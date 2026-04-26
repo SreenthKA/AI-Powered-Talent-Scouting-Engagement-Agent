@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}Chat — {{ candidate.name }}{% endblock %}
+{% block content %}
+  <p><a href="{{ url_for('admin_jd_view', jd_id=chat.jd_id) }}">← Back to shortlist</a></p>
+  <h1 style="margin-top:0; letter-spacing:-0.02em">Conversation · {{ candidate.name }}</h1>
+  <div class="muted" style="margin-bottom:18px">
+    <code>{{ chat.conversation_id }}</code> · JD: <a href="{{ url_for('admin_jd_view', jd_id=chat.jd_id) }}">{{ jd.title }}</a>
+    · started {{ chat.created_at[:19].replace('T',' ') }}
+    · updated {{ chat.updated_at[:19].replace('T',' ') }}
+  </div>
+
+  <div class="card reveal">
+    <div class="kv">
+      <div class="k">Lifecycle</div>
+      <div>
+        {% if chat.chat_status == 'closed' %}
+          <span class="badge purple"><span class="dot"></span>COMPLETED</span>
+          <span class="muted" style="margin-left:8px; font-size:13px">
+            ended by <strong>{{ chat.closed_by or 'agent' }}</strong>
+            {% if chat.closed_at %} on {{ chat.closed_at[:19].replace('T',' ') }}{% endif %}
+          </span>
+        {% else %}
+          <span class="badge blue"><span class="dot"></span>OPEN</span>
+        {% endif %}
+      </div>
+      {% if chat.closure_reason %}
+        <div class="k">Closure reason</div><div class="muted">{{ chat.closure_reason }}</div>
+      {% endif %}
+      <div class="k">Interest status</div>
+      <div>
+        {% if chat.interest_status == 'GREEN' %}
+          <span class="badge green"><span class="dot"></span>INTERESTED</span>
+        {% elif chat.interest_status == 'RED' %}
+          <span class="badge red"><span class="dot"></span>NOT INTERESTED</span>
+        {% else %}
+          <span class="badge pending"><span class="dot"></span>PENDING</span>
+        {% endif %}
+      </div>
+      {% if chat.interest_score is defined %}
+        <div class="k">Interest score</div>
+        <div>{{ '%.1f' % chat.interest_score }}/100</div>
+      {% endif %}
+      {% if chat.classification_reason %}
+        <div class="k">Classification reason</div><div class="muted">{{ chat.classification_reason }}</div>
+      {% endif %}
+      {% if chat.interest_source %}
+        <div class="k">Source</div><div><code>{{ chat.interest_source }}</code></div>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="chat-window reveal d1" style="height:auto; min-height:420px">
+    <div class="chat-header">
+      <div class="who">
+        <div class="avatar">◆</div>
+        <div>
+          <strong>Transcript</strong>
+          <div class="muted" style="font-size:12px">{{ chat.messages|length }} messages</div>
+        </div>
+      </div>
+    </div>
+    <div class="chat-messages">
+      {% for m in chat.messages %}
+        <div class="msg {{ m.sender }}">
+          <div>{{ m.content }}</div>
+          <div class="meta">
+            <code>{{ m.message_id }}</code> · {{ m.sender }} · {{ m.timestamp[:19].replace('T',' ') }}
+          </div>
+        </div>
+      {% else %}
+        <p class="muted" style="text-align:center; padding:20px">No messages yet.</p>
+      {% endfor %}
+      {% if chat.chat_status == 'closed' %}
+        <div class="closed-rail">
+          ✓ Conversation completed — ended by {{ chat.closed_by or 'agent' }}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+{% endblock %}

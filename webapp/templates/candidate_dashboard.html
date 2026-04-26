@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}Candidate — {{ candidate.name }}{% endblock %}
+{% block content %}
+  <h1 style="margin-top:0; letter-spacing:-0.02em">Hi, {{ candidate.name.split()[0] }} 👋</h1>
+  <p class="muted">{{ candidate.title }} · {{ candidate.years_experience }} yrs · {{ candidate.location }}</p>
+
+  <div class="card reveal">
+    <h2>Roles you've been shortlisted for</h2>
+    {% if jobs %}
+      <div class="grid-2">
+        {% for j in jobs %}
+          <div class="card lift" style="margin:0">
+            <div style="display:flex; justify-content:space-between; align-items:start; gap:10px">
+              <div>
+                <h3 style="margin:0; font-size:17px">{{ j.jd.title }}</h3>
+                <p class="muted" style="font-size:13px; margin:4px 0">
+                  {{ j.jd.role_family or '—' }} · {{ j.jd.location or 'Location TBD' }}
+                </p>
+              </div>
+              {% if j.interest_status == 'GREEN' %}
+                <span class="badge green"><span class="dot"></span>Interested</span>
+              {% elif j.interest_status == 'RED' %}
+                <span class="badge red"><span class="dot"></span>Not Interested</span>
+              {% else %}
+                <span class="badge pending"><span class="dot"></span>Pending</span>
+              {% endif %}
+            </div>
+            <div class="kv" style="margin:14px 0; grid-template-columns: 130px 1fr">
+              <div class="k">Match score</div>
+              <div>
+                <strong>{{ '%.1f' % j.match_score }}/100</strong>
+                <div class="score-bar match" style="margin-top:5px"><div style="width:{{ j.match_score }}%"></div></div>
+              </div>
+              <div class="k">Conversation</div>
+              <div>
+                {% if j.chat_status == 'closed' %}
+                  <span class="badge purple" style="font-size:11px"><span class="dot"></span>Completed</span>
+                  <span class="muted" style="font-size:12px"> · {{ j.message_count }} msgs</span>
+                {% elif j.has_chat %}
+                  {{ j.message_count }} messages · in progress
+                {% else %}not started{% endif %}
+              </div>
+            </div>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap">
+              <a class="btn secondary" style="flex:1" href="{{ url_for('candidate_job_view', jd_id=j.jd.jd_id) }}">View JD</a>
+              {% if j.chat_status == 'closed' %}
+                <a class="btn ghost" style="flex:1" href="{{ url_for('candidate_chat_view', jd_id=j.jd.jd_id) }}">View transcript</a>
+              {% elif j.has_chat %}
+                <a class="btn" style="flex:1" href="{{ url_for('candidate_chat_view', jd_id=j.jd.jd_id) }}">Continue chat →</a>
+              {% elif j.interest_status == 'RED' %}
+                <button class="btn ghost" style="flex:1" disabled>Declined</button>
+              {% else %}
+                <form method="post" action="{{ url_for('candidate_express_interest', jd_id=j.jd.jd_id) }}" style="flex:1; margin:0">
+                  <button class="btn success full" type="submit">I'm Interested</button>
+                </form>
+              {% endif %}
+            </div>
+            {% if j.interest_status != 'RED' and not j.has_chat %}
+              <form method="post" action="{{ url_for('candidate_not_interested', jd_id=j.jd.jd_id) }}" style="margin-top:8px"
+                    onsubmit="return confirm('Mark this role as Not Interested?');">
+                <button class="btn ghost full" type="submit" style="font-size:12px; padding:8px">Not Interested</button>
+              </form>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="muted">You haven't been shortlisted for any open roles yet. Check back soon.</p>
+    {% endif %}
+  </div>
+
+  <div class="card reveal d1">
+    <h2>Your profile</h2>
+    <div class="kv">
+      <div class="k">Candidate ID</div><div><code>{{ candidate.candidate_id }}</code></div>
+      <div class="k">Email</div><div>{{ candidate.email }}</div>
+      <div class="k">Current company</div><div>{{ candidate.current_company }}</div>
+      <div class="k">Expected comp</div><div>${{ '{:,}'.format(candidate.expected_salary_usd) }}</div>
+      <div class="k">Availability</div><div>{{ candidate.availability_weeks }} weeks</div>
+    </div>
+    <h3 style="margin-top:16px">Skills</h3>
+    <div class="pill-list">
+      {% for s in candidate.skills %}<span class="pill">{{ s }}</span>{% endfor %}
+    </div>
+  </div>
+{% endblock %}

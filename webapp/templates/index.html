@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block title %}Deccan AI Experts — Sign in{% endblock %}
+{% block content %}
+  <div class="hero hero-tight">
+    <div class="eyebrow">Deccan AI Experts · Talent Intelligence</div>
+    <h1>Find them. Engage them.<br>Know who's actually interested.</h1>
+    <p>Paste a JD. Get a ranked, explainable shortlist with real conversational outreach<br>
+       — and a verdict on every candidate before you pick up the phone.</p>
+  </div>
+
+  <div class="login-shell parallax">
+    <div class="login-card">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-target="tab-admin" role="tab" aria-selected="true">
+          <span class="tab-glyph">◆</span> Admin
+        </button>
+        <button class="tab" data-target="tab-candidate" role="tab" aria-selected="false">
+          <span class="tab-glyph">◇</span> Candidate
+        </button>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </div>
+
+      <div class="tab-panels">
+        <!-- Admin tab -->
+        <form class="tab-panel active" id="tab-admin"
+              method="post" action="{{ url_for('login_admin_submit') }}"
+              autocomplete="off">
+          <h2>Welcome back</h2>
+          <p class="muted" style="margin-top:-8px; margin-bottom:18px">
+            Sign in to post JDs and review candidate shortlists.
+          </p>
+          <label>Username</label>
+          <input type="text" name="username" autocomplete="username"
+                 spellcheck="false" autocapitalize="off" autocorrect="off"
+                 data-lpignore="true" data-1p-ignore="true"
+                 placeholder="Enter your admin username" required>
+          <label>Password</label>
+          <input type="password" name="password" autocomplete="current-password"
+                 data-lpignore="true" data-1p-ignore="true"
+                 placeholder="Enter your password" required>
+          <button class="btn big full" type="submit">Sign in as Admin</button>
+        </form>
+
+        <!-- Candidate tab -->
+        <form class="tab-panel" id="tab-candidate"
+              method="post" action="{{ url_for('login_candidate_submit') }}"
+              autocomplete="off">
+          <h2>Hello again</h2>
+          <p class="muted" style="margin-top:-8px; margin-bottom:18px">
+            Sign in to see roles you've been shortlisted for and chat with the recruiter.
+          </p>
+          <label>Email</label>
+          <input type="email" name="email" autocomplete="email"
+                 spellcheck="false" autocapitalize="off" autocorrect="off"
+                 data-lpignore="true" data-1p-ignore="true"
+                 placeholder="you@talentmail.dev" required>
+          <label>Password</label>
+          <input type="password" name="password" autocomplete="current-password"
+                 data-lpignore="true" data-1p-ignore="true"
+                 placeholder="Enter your password" required>
+          <button class="btn big full" type="submit">Sign in as Candidate</button>
+
+          {% if sample_emails %}
+            <details class="expander" style="margin-top:18px">
+              <summary>Need a demo account?</summary>
+              <p class="muted" style="font-size:12.5px; margin:8px 0">
+                Any email below works. Demo password: <code>candidate123</code>.
+              </p>
+              <ul class="muted" style="font-size:12.5px; line-height:1.9; padding-left:18px; margin:6px 0 4px">
+                {% for e in sample_emails %}<li><code>{{ e }}</code></li>{% endfor %}
+              </ul>
+            </details>
+          {% endif %}
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tabs   = document.querySelectorAll('.tabs .tab');
+    const panels = document.querySelectorAll('.tab-panel');
+    const indicator = document.querySelector('.tab-indicator');
+
+    function moveIndicator(activeTab) {
+      const r = activeTab.getBoundingClientRect();
+      const parent = activeTab.parentElement.getBoundingClientRect();
+      indicator.style.width = r.width + 'px';
+      indicator.style.left  = (r.left - parent.left) + 'px';
+    }
+    function activate(targetId) {
+      tabs.forEach(t => {
+        const on = t.dataset.target === targetId;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        if (on) moveIndicator(t);
+      });
+      panels.forEach(p => p.classList.toggle('active', p.id === targetId));
+    }
+    tabs.forEach(t => t.addEventListener('click', (e) => {
+      e.preventDefault();
+      activate(t.dataset.target);
+    }));
+    // initial position
+    requestAnimationFrame(() => moveIndicator(document.querySelector('.tab.active')));
+    window.addEventListener('resize', () => moveIndicator(document.querySelector('.tab.active')));
+  </script>
+{% endblock %}

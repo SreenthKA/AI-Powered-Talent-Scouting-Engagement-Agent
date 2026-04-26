@@ -1,0 +1,37 @@
+{
+  "jd_id": "JD-320B5A44",
+  "title": "Senior AI Engineer \u2014 Applied LLM Platform",
+  "role_family": "ML Engineer",
+  "location": "Bangalore",
+  "created_by": "ADMIN-001",
+  "created_at": "2026-04-26T09:09:51.167926+00:00",
+  "raw_text": "## Senior AI Engineer \u2014 Applied LLM Platform\r\n\r\n**Location:** Bangalore (Hybrid)\r\n\r\n### Required:\r\n- 5+ years of experience in Python and machine learning engineering  \r\n- Strong experience with LLMs, prompt engineering, and RAG pipelines  \r\n- Hands-on with PyTorch, LangChain/LlamaIndex, and vector databases  \r\n- Experience deploying models using Docker, Kubernetes, and AWS  \r\n- Strong understanding of APIs, microservices, and ML model serving  \r\n\r\n### Nice to have:\r\n- Experience with fine-tuning open-source foundation models  \r\n- Familiarity with agent frameworks and tool-calling workflows  \r\n- Exposure to MLOps tools like MLflow, Weights & Biases, or Kubeflow  \r\n- Knowledge of GraphRAG, knowledge graphs, or multimodal models  \r\n\r\n**Compensation:** $130k\u2013$170k",
+  "parsed": {
+    "title": "Senior AI Engineer \u2014 Applied LLM Platform",
+    "role_family": "ML Engineer",
+    "seniority": "Senior",
+    "min_years": 5,
+    "max_years": null,
+    "required_skills": [
+      "Python",
+      "Microservices",
+      "Machine Learning",
+      "PyTorch",
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "Vector Databases",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "nice_to_have_skills": [
+      "MLOps",
+      "Kubeflow"
+    ],
+    "location": "Bangalore",
+    "work_mode": "hybrid",
+    "salary_min_usd": 130000,
+    "salary_max_usd": 170000
+  }
+}

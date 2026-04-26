@@ -1,0 +1,195 @@
+{
+  "conversation_id": "CV-3A377610FF",
+  "candidate_id": "C1004",
+  "jd_id": "JD-320B5A44",
+  "created_at": "2026-04-26T09:15:53.768207+00:00",
+  "updated_at": "2026-04-26T09:21:12.039696+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-26734717",
+      "sender": "recruiter",
+      "content": "Hi Carlos, I saw you're a Senior ML Engineer at Postman with 7 years of experience and a strong background in Python and PyTorch. Are you up for a quick chat about the Senior AI Engineer role at Deccan AI Experts?",
+      "timestamp": "2026-04-26T09:15:54.709389+00:00"
+    },
+    {
+      "message_id": "MSG-F155252B",
+      "sender": "candidate",
+      "content": "yesh sure",
+      "timestamp": "2026-04-26T09:16:06.684990+00:00"
+    },
+    {
+      "message_id": "MSG-B6F1534D",
+      "sender": "recruiter",
+      "content": "Thanks for being open to a chat, Carlos. I'd love to confirm: are you interested in exploring the Senior AI Engineer role at Deccan AI Experts?",
+      "timestamp": "2026-04-26T09:16:07.502707+00:00"
+    },
+    {
+      "message_id": "MSG-8D484A8F",
+      "sender": "candidate",
+      "content": "yes yes",
+      "timestamp": "2026-04-26T09:16:15.156092+00:00"
+    },
+    {
+      "message_id": "MSG-7CDCB552",
+      "sender": "recruiter",
+      "content": "Got it \ud83d\udc4d that makes sense. What are you looking for in your next role, Carlos?",
+      "timestamp": "2026-04-26T09:16:15.816959+00:00"
+    },
+    {
+      "message_id": "MSG-97B908D2",
+      "sender": "candidate",
+      "content": "i like to work on advanced AI tech those are trending today and compete in AI era and gain more knowledge in AI.",
+      "timestamp": "2026-04-26T09:17:06.951592+00:00"
+    },
+    {
+      "message_id": "MSG-8F483F1C",
+      "sender": "recruiter",
+      "content": "Advanced AI tech is a great area to focus on. What specifically about the Senior AI Engineer role at Deccan AI Experts caught your attention, Carlos?",
+      "timestamp": "2026-04-26T09:17:08.018601+00:00"
+    },
+    {
+      "message_id": "MSG-505D1D49",
+      "sender": "candidate",
+      "content": "i liked the vision of the company and the technology the company uses and the fnuding from the big clients that will help me to work with best clients",
+      "timestamp": "2026-04-26T09:18:13.988362+00:00"
+    },
+    {
+      "message_id": "MSG-00914C1F",
+      "sender": "recruiter",
+      "content": "That's great, Carlos. You mentioned the company vision, technology, and funding. Can you tell me more about what specifically excites you about the tech we're using, like LLMs or LangChain?",
+      "timestamp": "2026-04-26T09:18:15.020910+00:00"
+    },
+    {
+      "message_id": "MSG-7ED5224B",
+      "sender": "candidate",
+      "content": "LLMs",
+      "timestamp": "2026-04-26T09:18:26.967870+00:00"
+    },
+    {
+      "message_id": "MSG-EDEDDB82",
+      "sender": "recruiter",
+      "content": "LLMs are a key part of our tech stack. Cool \u2014 quick logistics one then, if that's okay: what's your current notice period like, Carlos?",
+      "timestamp": "2026-04-26T09:18:27.810308+00:00"
+    },
+    {
+      "message_id": "MSG-4E1D09F0",
+      "sender": "candidate",
+      "content": "2 weeks",
+      "timestamp": "2026-04-26T09:19:13.899911+00:00"
+    },
+    {
+      "message_id": "MSG-53F0A6C0",
+      "sender": "recruiter",
+      "content": "2 weeks notice \u2014 that's quick, nice. What are your thoughts on relocation to Bangalore for this role, Carlos?",
+      "timestamp": "2026-04-26T09:19:29.902788+00:00"
+    },
+    {
+      "message_id": "MSG-9C5C4823",
+      "sender": "candidate",
+      "content": "yeah i can relocate to bangalore",
+      "timestamp": "2026-04-26T09:19:57.213551+00:00"
+    },
+    {
+      "message_id": "MSG-53142FAA",
+      "sender": "recruiter",
+      "content": "Relocation to Bangalore works for you \u2014 great. Now, I'd love a gut check: on a scale of 1-10, how interested are you in this Senior AI Engineer role?",
+      "timestamp": "2026-04-26T09:19:58.187988+00:00"
+    },
+    {
+      "message_id": "MSG-FA3D45A9",
+      "sender": "candidate",
+      "content": "10",
+      "timestamp": "2026-04-26T09:20:04.517671+00:00"
+    },
+    {
+      "message_id": "MSG-AE47C763",
+      "sender": "recruiter",
+      "content": "Thanks for the 10, Carlos \ud83d\ude42. Any questions about the role, team, or anything else before we wrap up?",
+      "timestamp": "2026-04-26T09:20:05.713697+00:00"
+    },
+    {
+      "message_id": "MSG-F82056E2",
+      "sender": "candidate",
+      "content": "from when will the work start for me?",
+      "timestamp": "2026-04-26T09:20:53.356315+00:00"
+    },
+    {
+      "message_id": "MSG-C5DAA102",
+      "sender": "recruiter",
+      "content": "The JD doesn't spell that out \u2014 I can flag it for the hiring team, though. Typically, we're looking at a start date around the time the notice period ends. Anything else you'd like to know about the role or team?",
+      "timestamp": "2026-04-26T09:20:54.369450+00:00"
+    },
+    {
+      "message_id": "MSG-E1B73DAC",
+      "sender": "candidate",
+      "content": "no thats it",
+      "timestamp": "2026-04-26T09:21:10.556254+00:00"
+    },
+    {
+      "message_id": "MSG-1C781221",
+      "sender": "recruiter",
+      "content": "Thanks, Carlos \u2014 it was great chatting with you. I'll get your info over to the hiring team.",
+      "timestamp": "2026-04-26T09:21:11.355779+00:00"
+    },
+    {
+      "message_id": "MSG-7BA53595",
+      "sender": "recruiter",
+      "content": "Amazing \u2014 thanks for the great chat, Carlos \u2728. I've got everything I need from my side. I'll loop our hiring team in today and come back to you with concrete next steps very soon. Talk soon!",
+      "timestamp": "2026-04-26T09:21:12.038938+00:00"
+    }
+  ],
+  "interest_status": "GREEN",
+  "classification_reason": "Candidate expressed strong interest in the role and company vision",
+  "chat_status": "closed",
+  "closed_by": "agent",
+  "closure_reason": "Agent closed: phase=closed, qa_done=True, interest=GREEN. Candidate expressed strong interest in the role and company vision",
+  "closed_at": "2026-04-26T09:21:12.039696+00:00",
+  "state": {
+    "phase": "closed",
+    "phase_history": [
+      "opening",
+      "motivation",
+      "logistics",
+      "interest_rating",
+      "candidate_qa"
+    ],
+    "clarify_count": {
+      "opening": 2,
+      "motivation": 2,
+      "logistics": 1,
+      "interest_rating": 0,
+      "candidate_qa": 1,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": "advanced AI tech, company vision, technology, funding, LLMs",
+      "notice_period": "2 weeks",
+      "compensation": "$136,800",
+      "relocation": "willing",
+      "interest_rating": 10,
+      "concerns": [],
+      "candidate_questions": [
+        "start date"
+      ],
+      "negative_signals": [],
+      "positive_signals": [
+        "available for a quick chat",
+        "interested in exploring the role",
+        "interested in advanced AI tech",
+        "company vision",
+        "technology",
+        "funding",
+        "LLMs",
+        "liked the company vision",
+        "excited about LLMs",
+        "can relocate to Bangalore",
+        "relocation to Bangalore",
+        "interested in LLMs"
+      ]
+    },
+    "explicit_decline": false,
+    "qa_done": true
+  },
+  "interest_score": 95.0,
+  "interest_source": "llm"
+}

@@ -1,0 +1,55 @@
+{
+  "conversation_id": "CV-1E5C98BF53",
+  "candidate_id": "C1010",
+  "jd_id": "JD-7B0DDEF0",
+  "created_at": "2026-04-26T17:51:50.967620+00:00",
+  "updated_at": "2026-04-26T17:51:50.970974+00:00",
+  "messages": [
+    {
+      "message_id": "MSG-2FA14CBD",
+      "sender": "candidate",
+      "content": "[Declined: marked Not Interested from dashboard]",
+      "timestamp": "2026-04-26T17:51:50.969063+00:00"
+    }
+  ],
+  "interest_status": "RED",
+  "classification_reason": "Candidate explicitly clicked 'Not Interested' on the dashboard.",
+  "chat_status": "closed",
+  "closed_by": "candidate",
+  "closure_reason": "Candidate declined from the dashboard.",
+  "closed_at": "2026-04-26T17:51:50.970974+00:00",
+  "state": {
+    "phase": "opening",
+    "phase_history": [],
+    "clarify_count": {
+      "opening": 0,
+      "motivation": 0,
+      "tech_fit": 0,
+      "logistics": 0,
+      "self_rating": 0,
+      "candidate_qa": 0,
+      "closed": 0
+    },
+    "extracted": {
+      "motivation": null,
+      "tech_fit_summary": null,
+      "notice_period": null,
+      "compensation": null,
+      "relocation": null,
+      "interest_rating": null,
+      "skill_ratings": [],
+      "confidence_signals": [],
+      "concerns": [],
+      "candidate_questions": [],
+      "negative_signals": [],
+      "positive_signals": [],
+      "recruiter_notes": ""
+    },
+    "explicit_decline": false,
+    "qa_done": false,
+    "questions_asked": [],
+    "jd_questions_answered": 0
+  },
+  "interest_score": 0.0,
+  "interest_source": "manual"
+}

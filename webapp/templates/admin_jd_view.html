@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block title %}{{ jd.title }} — Shortlist{% endblock %}
+{% block content %}
+  <p><a href="{{ url_for('admin_dashboard') }}">← Back to Dashboard</a></p>
+  <h1 style="margin-top:0; letter-spacing:-0.02em">{{ jd.title }}</h1>
+  <div class="muted" style="margin-bottom:20px">
+    <code>{{ jd.jd_id }}</code> · {{ jd.parsed.role_family or '—' }} · {{ jd.parsed.location or 'Location TBD' }} · created {{ jd.created_at[:19].replace('T',' ') }}
+  </div>
+
+  <div class="grid-2">
+    <div class="card reveal">
+      <h3>Parsed JD</h3>
+      <div class="kv">
+        <div class="k">Role family</div><div>{{ jd.parsed.role_family or '—' }}</div>
+        <div class="k">Seniority</div><div>{{ jd.parsed.seniority or '—' }}</div>
+        <div class="k">Experience</div><div>{{ jd.parsed.min_years or '?' }}–{{ jd.parsed.max_years or '?' }} yrs</div>
+        <div class="k">Location</div><div>{{ jd.parsed.location or '—' }}</div>
+        <div class="k">Work mode</div><div>{{ jd.parsed.work_mode or '—' }}</div>
+        {% if jd.parsed.salary_min_usd %}
+          <div class="k">Salary band</div><div>${{ '{:,}'.format(jd.parsed.salary_min_usd) }} – ${{ '{:,}'.format(jd.parsed.salary_max_usd) }}</div>
+        {% endif %}
+      </div>
+      <h3 style="margin-top:18px">Required skills</h3>
+      <div class="pill-list">{% for s in jd.parsed.required_skills %}<span class="pill ok">{{ s }}</span>{% endfor %}</div>
+      {% if jd.parsed.nice_to_have_skills %}
+        <h3 style="margin-top:18px">Nice to have</h3>
+        <div class="pill-list">{% for s in jd.parsed.nice_to_have_skills %}<span class="pill">{{ s }}</span>{% endfor %}</div>
+      {% endif %}
+    </div>
+
+    <div class="card reveal d1">
+      <h3>Raw JD</h3>
+      <pre class="raw">{{ jd.raw_text }}</pre>
+    </div>
+  </div>
+
+  <div class="card reveal d2">
+    <h2>Ranked Shortlist · Top {{ entries|length }}</h2>
+    <p class="muted" style="margin-top:-6px">
+      Ranked by <strong>Final = 0.6 × Match + 0.4 × Interest</strong>.
+      Interested candidates first; <strong>Not Interested</strong> candidates pushed to the bottom regardless of match.
+    </p>
+    <table class="data">
+      <thead>
+        <tr>
+          <th>#</th><th>Candidate</th><th>Match</th><th>Interest</th>
+          <th>Final</th><th>Status</th><th>Chat</th><th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for e in entries %}
+          <tr>
+            <td><span class="rank-pill {% if e.rank == 1 %}gold{% endif %}">{{ e.rank }}</span></td>
+            <td>
+              <strong>{{ e.candidate.name }}</strong>
+              <div class="muted" style="font-size:12px">{{ e.candidate.title }} · {{ e.candidate.years_experience }} yrs · {{ e.candidate.current_company }}</div>
+            </td>
+            <td>
+              <div style="display:flex; gap:8px; align-items:center">
+                <div class="score-bar match" style="width:120px"><div style="width:{{ e.match_score }}%"></div></div>
+                <span style="font-weight:600; font-size:13px">{{ '%.1f' % e.match_score }}</span>
+              </div>
+            </td>
+            <td>
+              {% if e.interest_status == 'PENDING' %}
+                <span class="muted" style="font-size:12px">— pending —</span>
+              {% else %}
+                <div style="display:flex; gap:8px; align-items:center">
+                  <div class="score-bar interest" style="width:120px"><div style="width:{{ e.interest_score }}%"></div></div>
+                  <span style="font-weight:600; font-size:13px">{{ '%.1f' % e.interest_score }}</span>
+                </div>
+              {% endif %}
+            </td>
+            <td><span class="final-chip">{{ '%.1f' % e.final_score }}</span></td>
+            <td>
+              {% if e.interest_status == 'GREEN' %}
+                <span class="badge green"><span class="dot"></span>INTERESTED</span>
+              {% elif e.interest_status == 'RED' %}
+                <span class="badge red"><span class="dot"></span>NOT INTERESTED</span>
+              {% else %}
+                <span class="badge pending"><span class="dot"></span>PENDING</span>
+              {% endif %}
+            </td>
+            <td>
+              {% if e.conversation_id %}
+                <span class="muted" style="font-size:12px">{{ e.message_count }} msgs</span>
+                {% if e.chat_status == 'closed' %}
+                  <span class="badge purple" style="font-size:10.5px; margin-left:6px" title="{{ e.closure_reason or '' }}">
+                    ✓ {{ (e.closed_by or 'agent')|capitalize }}-ended
+                  </span>
+                {% endif %}
+                <a class="btn secondary" style="padding:5px 10px; font-size:12px; margin-left:6px"
+                   href="{{ url_for('admin_view_chat', conversation_id=e.conversation_id) }}">View</a>
+              {% else %}
+                <span class="muted" style="font-size:12px">— none —</span>
+              {% endif %}
+            </td>
+            <td><a class="btn secondary" style="padding:6px 12px; font-size:12px"
+                   href="{{ url_for('admin_candidate_detail', jd_id=jd.jd_id, cid=e.candidate.candidate_id) }}">Details →</a></td>
+          </tr>
+          {% if e.rank_explanation %}
+            <tr>
+              <td></td>
+              <td colspan="7">
+                <div class="rank-explanation">
+                  <strong style="color:var(--accent)">#{{ e.rank }}</strong> · {{ e.rank_explanation }}
+                  {% if e.interest_reason %}<br><span class="muted">{{ e.interest_reason }}</span>{% endif %}
+                </div>
+              </td>
+            </tr>
+          {% endif %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% endblock %}
